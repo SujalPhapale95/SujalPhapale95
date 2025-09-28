@@ -7,9 +7,6 @@ I love blending art and technology, experimenting with tools like **Python, Java
 
 
  
-<a href="https://github.com/SujalPhapale95" target="_blank">
-  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-</a>
 
 <a href="https://www.linkedin.com/in/sujal-phapale-545b6a318/" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
