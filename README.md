@@ -25,8 +25,3 @@ I love blending art and technology, experimenting with tools like **Python, Java
 </p>  
 
 ---
-
-## 📊 Stats  
-
-![Sujal's GitHub stats](https://github-readme-stats.vercel.app/api?username=SujalPhapale95&show_icons=true&theme=radical)
----
