@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 106" width="860" height="106" role="img" aria-label="Director note intro card for Sujal Phapale">
+  <style>
+    .m { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; }
+    .s { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .blink { animation: blink 1.4s step-end infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.25; } }
+  </style>
+
+  <rect x="1" y="1" width="858" height="104" rx="8" fill="#1E222E" stroke="#32384A" stroke-width="1.5" />
+  <rect x="1" y="1" width="6" height="104" rx="3" fill="#FF7A1A" />
+
+  <rect x="22" y="18" width="68" height="68" rx="6" fill="#0F1118" stroke="#FF7A1A" stroke-width="1.5" />
+  <polygon points="56,30 76,41 56,52 36,41" fill="#2EC4B6" />
+  <polygon points="36,41 56,52 56,72 36,61" fill="#FF7A1A" />
+  <polygon points="76,41 56,52 56,72 76,61" fill="#38A3F1" />
+
+  <text x="108" y="37" fill="#F4B942" font-size="11" font-weight="700" letter-spacing="1.2" class="m">DIRECTOR'S NOTE // CODE + 3D CRAFT</text>
+  <text x="108" y="62" fill="#F5F2EB" font-size="14" class="s">Computer Engineering graduate (RAIT '26) building AI/ML pipelines, RAG chatbots,</text>
+  <text x="108" y="83" fill="#F5F2EB" font-size="14" class="s">FastAPI backends, and local PyTorch models — alongside freelance Blender 3D &amp; shorts.</text>
+
+</svg>

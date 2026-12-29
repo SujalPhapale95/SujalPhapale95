@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 82" width="860" height="82" role="img" aria-label="SCENE 03 // DEEP LEARNING - LLMs from Scratch (Local CUDA)">
+  <style>
+    .m { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; }
+    .s { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .blink { animation: blink 1.4s step-end infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.25; } }
+  </style>
+
+  <rect x="1" y="1" width="858" height="80" rx="6" fill="#1E222E" stroke="#38A3F1" stroke-width="1.6" />
+  <rect x="1" y="1" width="10" height="80" rx="3" fill="#38A3F1" />
+  <text x="26" y="24" fill="#38A3F1" font-size="10.5" font-weight="800" letter-spacing="1.2" class="m">SCENE 03 // DEEP LEARNING</text>
+  <text x="26" y="48" fill="#F5F2EB" font-size="19.5" font-weight="800" class="s">LLMs from Scratch (Local CUDA)</text>
+  <text x="26" y="68" fill="#969EB3" font-size="12" class="s">GPT-Style Transformer Blocks, Multi-Head Attention &amp; Training Loops in PyTorch</text>
+  <rect x="712" y="25" width="126" height="30" rx="4" fill="#38A3F1" />
+  <text x="775" y="44" text-anchor="middle" fill="#0F1118" font-size="11" font-weight="800" letter-spacing="1" class="m">SHIPPED</text>
+
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 60" width="270" height="60" role="img" aria-label="INSTAGRAM - 3D ART · SHORTS">
+  <style>
+    .m { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; }
+    .s { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .blink { animation: blink 1.4s step-end infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.25; } }
+  </style>
+
+  <rect x="1" y="1" width="268" height="58" rx="6" fill="#1E222E" stroke="#32384A" stroke-width="1.5" />
+  <rect x="1" y="1" width="8" height="58" rx="3" fill="#FF7A1A" />
+  <text x="24" y="26" fill="#F5F2EB" font-size="13.5" font-weight="800" letter-spacing="0.8" class="m">INSTAGRAM</text>
+  <text x="24" y="45" fill="#FF7A1A" font-size="10.5" font-weight="700" class="m">3D ART · SHORTS</text>
+  <text x="252" y="35" text-anchor="end" fill="#FF7A1A" font-size="15" font-weight="700" class="m">↗</text>
+
+</svg>

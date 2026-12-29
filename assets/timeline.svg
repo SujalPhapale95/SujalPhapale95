@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 204" width="860" height="204" role="img" aria-label="Blender Dope Sheet Career Keyframe Timeline">
+  <style>
+    .m { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; }
+    .s { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .blink { animation: blink 1.4s step-end infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.25; } }
+  </style>
+
+  <rect x="1" y="1" width="858" height="202" rx="8" fill="#151821" stroke="#32384A" stroke-width="1.5" />
+  <path d="M 1 9 Q 1 1 9 1 L 851 1 Q 859 1 859 9 L 859 32 L 1 32 Z" fill="#1E222E" />
+  <line x1="1" y1="32" x2="859" y2="32" stroke="#32384A" stroke-width="1" />
+  <text x="18" y="20" fill="#969EB3" font-size="10" font-weight="700" letter-spacing="1" class="m">DOPESHEET // CAREER KEYFRAMES</text>
+  <text x="842" y="20" text-anchor="end" fill="#F4B942" font-size="10" class="m">FRAMES: 001 → 2026</text>
+  <line x1="30" y1="32" x2="30" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="47" y1="32" x2="47" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="64" y1="32" x2="64" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="81" y1="32" x2="81" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="98" y1="32" x2="98" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="115" y1="32" x2="115" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="132" y1="32" x2="132" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="149" y1="32" x2="149" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="166" y1="32" x2="166" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="183" y1="32" x2="183" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="200" y1="32" x2="200" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="217" y1="32" x2="217" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="234" y1="32" x2="234" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="251" y1="32" x2="251" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="268" y1="32" x2="268" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="285" y1="32" x2="285" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="302" y1="32" x2="302" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="319" y1="32" x2="319" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="336" y1="32" x2="336" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="353" y1="32" x2="353" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="370" y1="32" x2="370" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="387" y1="32" x2="387" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="404" y1="32" x2="404" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="421" y1="32" x2="421" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="438" y1="32" x2="438" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="455" y1="32" x2="455" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="472" y1="32" x2="472" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="489" y1="32" x2="489" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="506" y1="32" x2="506" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="523" y1="32" x2="523" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="540" y1="32" x2="540" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="557" y1="32" x2="557" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="574" y1="32" x2="574" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="591" y1="32" x2="591" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="608" y1="32" x2="608" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="625" y1="32" x2="625" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="642" y1="32" x2="642" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="659" y1="32" x2="659" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="676" y1="32" x2="676" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="693" y1="32" x2="693" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="710" y1="32" x2="710" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="727" y1="32" x2="727" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="744" y1="32" x2="744" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="761" y1="32" x2="761" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="778" y1="32" x2="778" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="795" y1="32" x2="795" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="812" y1="32" x2="812" y2="39" stroke="#32384A" stroke-width="1" />
+  <line x1="829" y1="32" x2="829" y2="39" stroke="#32384A" stroke-width="1" />
+
+  <line x1="92" y1="98" x2="772" y2="98" stroke="#32384A" stroke-width="3" />
+  <text x="92" y="64" text-anchor="middle" fill="#969EB3" font-size="10" font-weight="700" class="m">2022–26</text>
+  <polygon points="92,111 105,98 92,85 79,98" fill="#38A3F1" stroke="#0F1118" stroke-width="2" />  <line x1="92" y1="115" x2="92" y2="140" stroke="#32384A" stroke-width="1" stroke-dasharray="3 3" />  <text x="92" y="158" text-anchor="middle" fill="#38A3F1" font-size="11.5" font-weight="800" class="m">RAIT, NAVI MUMBAI</text>  <text x="92" y="176" text-anchor="middle" fill="#F5F2EB" font-size="11.5" class="s">B.Tech CS</text>
+  <text x="262" y="64" text-anchor="middle" fill="#969EB3" font-size="10" font-weight="700" class="m">2024–25</text>
+  <polygon points="262,111 275,98 262,85 249,98" fill="#F25F5C" stroke="#0F1118" stroke-width="2" />  <line x1="262" y1="115" x2="262" y2="140" stroke="#32384A" stroke-width="1" stroke-dasharray="3 3" />  <text x="262" y="158" text-anchor="middle" fill="#F25F5C" font-size="11.5" font-weight="800" class="m">THE WALL</text>  <text x="262" y="176" text-anchor="middle" fill="#F5F2EB" font-size="11.5" class="s">Jr. Design Head</text>
+  <text x="432" y="64" text-anchor="middle" fill="#969EB3" font-size="10" font-weight="700" class="m">2026</text>
+  <polygon points="432,111 445,98 432,85 419,98" fill="#F4B942" stroke="#0F1118" stroke-width="2" />  <line x1="432" y1="115" x2="432" y2="140" stroke="#32384A" stroke-width="1" stroke-dasharray="3 3" />  <text x="432" y="158" text-anchor="middle" fill="#F4B942" font-size="11.5" font-weight="800" class="m">TATA × HONEYCOMB</text>  <text x="432" y="176" text-anchor="middle" fill="#F5F2EB" font-size="11.5" class="s">ITMS Survey</text>
+  <text x="602" y="64" text-anchor="middle" fill="#969EB3" font-size="10" font-weight="700" class="m">ACTIVE</text>
+  <polygon points="602,111 615,98 602,85 589,98" fill="#FF7A1A" stroke="#0F1118" stroke-width="2" />  <line x1="602" y1="115" x2="602" y2="140" stroke="#32384A" stroke-width="1" stroke-dasharray="3 3" />  <text x="602" y="158" text-anchor="middle" fill="#FF7A1A" font-size="11.5" font-weight="800" class="m">BLENDER 3D</text>  <text x="602" y="176" text-anchor="middle" fill="#F5F2EB" font-size="11.5" class="s">Solo Freelance</text>
+  <rect x="730" y="48" width="84" height="20" rx="3" fill="#2EC4B6" />  <text x="772" y="62" text-anchor="middle" fill="#0F1118" font-size="9.5" font-weight="800" class="m">▶ KEYFRAME</text>  <polygon points="772,118 792,98 772,78 752,98" fill="none" stroke="#2EC4B6" stroke-width="2" class="pulse" />
+  <polygon points="772,111 785,98 772,85 759,98" fill="#2EC4B6" stroke="#0F1118" stroke-width="2" />  <line x1="772" y1="115" x2="772" y2="140" stroke="#32384A" stroke-width="1" stroke-dasharray="3 3" />  <text x="772" y="158" text-anchor="middle" fill="#2EC4B6" font-size="11.5" font-weight="800" class="m">NEXT ROLE</text>  <text x="772" y="176" text-anchor="middle" fill="#F5F2EB" font-size="11.5" class="s">SWE / AI Eng</text>
+
+</svg>
