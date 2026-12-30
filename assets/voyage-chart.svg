@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="Animated hydrographic career survey chart from RAIT to Open Harbor">
+<title>Animated hydrographic career survey chart from RAIT to Open Harbor</title>
+<defs>
+<style>.f{font-family:Georgia, 'Times New Roman', serif;}.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;}.course{animation:cs 2.8s linear infinite}@keyframes cs{to{stroke-dashoffset:-24}}.spinSlow{animation:sp 40s linear infinite;transform-origin:918px 98px}@keyframes sp{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}.sway{animation:sw 5.5s ease-in-out infinite;transform-origin:918px 98px}@keyframes sw{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}.wave{animation:wv 7s ease-in-out infinite}@keyframes wv{0%,100%{transform:translateX(-6px)}50%{transform:translateX(8px)}}.sonar{animation:sn 3s cubic-bezier(.2,.7,.3,1) infinite;transform-origin:864px 198px}.sonar2{animation:sn 3s 1.5s cubic-bezier(.2,.7,.3,1) infinite;transform-origin:864px 198px}@keyframes sn{0%{transform:scale(.8);opacity:.85}100%{transform:scale(2.1);opacity:0}}</style>
+
+  <radialGradient id="pg_vc" cx="50%" cy="46%" r="68%">
+    <stop offset="0%" stop-color="#f3ead7"/>
+    <stop offset="76%" stop-color="#f3ead7"/>
+    <stop offset="100%" stop-color="#dfd0b2"/>
+  </radialGradient>
+  <pattern id="dgrid_vc" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#c8bca4" stroke-width="0.52" opacity="0.55"/>
+  </pattern>
+  <pattern id="dmaj_vc" width="120" height="120" patternUnits="userSpaceOnUse">
+    <rect width="120" height="120" fill="url(#dgrid_vc)"/>
+    <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#c8bca4" stroke-width="0.85" opacity="0.72"/>
+  </pattern>
+  <pattern id="hatch_vc" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#16304a" stroke-width="0.85" opacity="0.42"/>
+  </pattern>
+  <pattern id="redHatch_vc" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#c44528" stroke-width="0.85" opacity="0.36"/>
+  </pattern>
+  <pattern id="tealHatch_vc" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#2f7a6d" stroke-width="0.85" opacity="0.35"/>
+  </pattern>
+
+</defs>
+
+
+<rect width="1000" height="320" rx="3" fill="url(#pg_vc)"/>
+<rect x="16" y="16" width="968" height="288" fill="url(#dmaj_vc)"/>
+<rect x="8" y="8" width="984" height="304" fill="none" stroke="#16304a" stroke-width="1.6"/>
+<rect x="16" y="16" width="968" height="288" fill="none" stroke="#16304a" stroke-width="0.8"/>
+<text x="96.7" y="310.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">A</text><line x1="177.3" y1="8" x2="177.3" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="177.3" y1="304" x2="177.3" y2="312" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="258.0" y="310.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">B</text><line x1="338.7" y1="8" x2="338.7" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="338.7" y1="304" x2="338.7" y2="312" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="419.3" y="310.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">C</text><line x1="500.0" y1="8" x2="500.0" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="500.0" y1="304" x2="500.0" y2="312" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="580.7" y="310.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">D</text><line x1="661.3" y1="8" x2="661.3" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="661.3" y1="304" x2="661.3" y2="312" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="742.0" y="310.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">E</text><line x1="822.7" y1="8" x2="822.7" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="822.7" y1="304" x2="822.7" y2="312" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="903.3" y="310.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">F</text>
+<line x1="8" y1="64" x2="14" y2="64" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="64" x2="992" y2="64" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="100" x2="14" y2="100" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="100" x2="992" y2="100" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="136" x2="14" y2="136" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="136" x2="992" y2="136" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="172" x2="14" y2="172" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="172" x2="992" y2="172" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="208" x2="14" y2="208" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="208" x2="992" y2="208" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="244" x2="14" y2="244" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="244" x2="992" y2="244" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="280" x2="14" y2="280" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="280" x2="992" y2="280" stroke="#7893ab" stroke-width="0.6"/>
+<!-- Corner optical crop crosshairs -->
+<circle cx="12" cy="12" r="1.4" fill="#c44528"/><circle cx="988" cy="12" r="1.4" fill="#c44528"/>
+<circle cx="12" cy="308" r="1.4" fill="#c44528"/><circle cx="988" cy="308" r="1.4" fill="#c44528"/>
+<!-- Top Folio Header Band -->
+<line x1="16" y1="42" x2="984" y2="42" stroke="#16304a" stroke-width="1"/>
+<rect x="16" y="16" width="112" height="26" fill="#16304a"/>
+<text x="72" y="33" class="m" font-size="10.5" font-weight="700" fill="#f3ead7" text-anchor="middle" letter-spacing="1.4">SHEET 06</text>
+<text x="142" y="33" class="m" font-size="11.5" font-weight="700" fill="#16304a" text-anchor="start" letter-spacing="1.35">HYDROGRAPHIC SURVEY CHART  //  2022 – 2026</text>
+<text x="972" y="33" class="m" font-size="9.8" font-weight="600" fill="#385a7a" text-anchor="end" letter-spacing="1">5 CHARTED WAYPOINTS</text>
+
+
+<g class="wave">
+  <path d="M 16 250 Q 140 224 270 242 T 540 232 T 820 248 T 984 230" fill="none" stroke="#7893ab" stroke-width="0.95" opacity="0.65"/>
+  <path d="M 16 268 Q 160 244 300 262 T 580 250 T 850 268 T 984 252" fill="none" stroke="#7893ab" stroke-width="0.85" opacity="0.5"/>
+  <path d="M 16 284 Q 180 266 330 280 T 620 272 T 890 284 T 984 274" fill="none" stroke="#7893ab" stroke-width="0.7" opacity="0.38"/>
+</g>
+<text x="62" y="266" class="m" font-size="7.5" font-weight="700" fill="#7893ab" text-anchor="start" >12m</text><text x="214" y="276" class="m" font-size="7.5" font-weight="700" fill="#7893ab" text-anchor="start" >18m</text><text x="408" y="262" class="m" font-size="7.5" font-weight="700" fill="#7893ab" text-anchor="start" >14m</text>
+<text x="612" y="278" class="m" font-size="7.5" font-weight="700" fill="#7893ab" text-anchor="start" >22m</text><text x="776" y="268" class="m" font-size="7.5" font-weight="700" fill="#7893ab" text-anchor="start" >16m</text><text x="944" y="262" class="m" font-size="7.5" font-weight="700" fill="#7893ab" text-anchor="start" >09m</text>
+
+
+<g opacity="0.92">
+  <g class="spinSlow">
+    <circle cx="918" cy="98" r="32" fill="#f3ead7" stroke="#16304a" stroke-width="1" stroke-dasharray="6 4"/>
+    <circle cx="918" cy="66" r="2" fill="#c44528"/>
+  </g>
+  <circle cx="918" cy="98" r="24" fill="none" stroke="#16304a" stroke-width="0.8"/>
+  <polygon points="918,70 922.5,98 918,126 913.5,98" fill="#16304a"/>
+  <polygon points="890,98 918,93.5 946,98 918,102.5" fill="#385a7a"/>
+  <g class="sway">
+    <polygon points="918,72 921.2,98 914.8,98" fill="#c44528"/>
+  </g>
+  <circle cx="918" cy="98" r="3.2" fill="#f3ead7" stroke="#16304a" stroke-width="1.4"/>
+  <text x="918" y="62" class="m" font-size="9" font-weight="700" fill="#c44528" text-anchor="middle" >N</text>
+</g>
+
+<path d="M 106 200 C 180 200, 220 128, 296 128 C 372 128, 410 202, 486 202 C 562 202, 600 128, 676 128 C 752 128, 790 198, 864 198" fill="none" stroke="#e8dbc2" stroke-width="7" stroke-linecap="round"/>
+<path d="M 106 200 C 180 200, 220 128, 296 128 C 372 128, 410 202, 486 202 C 562 202, 600 128, 676 128 C 752 128, 790 198, 864 198" fill="none" stroke="#c44528" stroke-width="1.8" stroke-dasharray="6 6" class="course"/>
+<circle r="4.5" fill="#c44528" stroke="#f3ead7" stroke-width="1.6">
+  <animateMotion dur="14s" repeatCount="indefinite" path="M 106 200 C 180 200, 220 128, 296 128 C 372 128, 410 202, 486 202 C 562 202, 600 128, 676 128 C 752 128, 790 198, 864 198" calcMode="spline" keyTimes="0;1" keySplines="0.35 0 0.65 1"/>
+</circle>
+<text x="106" y="178" class="m" font-size="9.5" font-weight="700" fill="#385a7a" text-anchor="middle" >2022–26</text><circle cx="106" cy="200" r="11" fill="#f3ead7" stroke="#16304a" stroke-width="2"/><text x="106" y="203.5" class="m" font-size="9" font-weight="700" fill="#16304a" text-anchor="middle" >01</text><text x="106" y="229" class="f" font-size="13.5" font-weight="700" fill="#16304a" text-anchor="middle" >RAIT, Navi Mumbai</text><text x="106" y="245" class="s" font-size="11" font-weight="500" fill="#385a7a" text-anchor="middle" >B.Tech Computer Eng</text><text x="296" y="106" class="m" font-size="9.5" font-weight="700" fill="#385a7a" text-anchor="middle" >MAR 2024</text><circle cx="296" cy="128" r="11" fill="#f3ead7" stroke="#16304a" stroke-width="2"/><text x="296" y="131.5" class="m" font-size="9" font-weight="700" fill="#16304a" text-anchor="middle" >02</text><text x="296" y="157" class="f" font-size="13.5" font-weight="700" fill="#16304a" text-anchor="middle" >Blender Instructor</text><text x="296" y="173" class="s" font-size="11" font-weight="500" fill="#385a7a" text-anchor="middle" >2-Day Workshop (50–80)</text><text x="486" y="180" class="m" font-size="9.5" font-weight="700" fill="#385a7a" text-anchor="middle" >2024–25</text><circle cx="486" cy="202" r="11" fill="#f3ead7" stroke="#16304a" stroke-width="2"/><text x="486" y="205.5" class="m" font-size="9" font-weight="700" fill="#16304a" text-anchor="middle" >03</text><text x="486" y="231" class="f" font-size="13.5" font-weight="700" fill="#16304a" text-anchor="middle" >THE Wall</text><text x="486" y="247" class="s" font-size="11" font-weight="500" fill="#385a7a" text-anchor="middle" >Jr. Designer Head</text><text x="676" y="106" class="m" font-size="9.5" font-weight="700" fill="#c44528" text-anchor="middle" >JAN–MAY '26</text><circle cx="676" cy="128" r="11" fill="#f3ead7" stroke="#16304a" stroke-width="2"/><text x="676" y="131.5" class="m" font-size="9" font-weight="700" fill="#16304a" text-anchor="middle" >04</text><text x="676" y="157" class="f" font-size="13.5" font-weight="700" fill="#16304a" text-anchor="middle" >Tata × Honeycomb</text><text x="676" y="173" class="s" font-size="11" font-weight="500" fill="#385a7a" text-anchor="middle" >ITMS 4-Junction Survey</text><circle cx="864" cy="198" r="14" fill="none" stroke="#c44528" stroke-width="1.3" class="sonar"/><circle cx="864" cy="198" r="14" fill="none" stroke="#c44528" stroke-width="1" class="sonar2"/><rect x="826" y="153" width="76" height="17" fill="#c44528"/><text x="864" y="164.5" class="m" font-size="8.5" font-weight="700" fill="#f3ead7" text-anchor="middle" >▶ CURRENT</text><circle cx="864" cy="198" r="11" fill="#f3ead7" stroke="#c44528" stroke-width="2"/><text x="864" y="201.5" class="m" font-size="9" font-weight="700" fill="#c44528" text-anchor="middle" >05</text><text x="864" y="227" class="f" font-size="13.5" font-weight="700" fill="#16304a" text-anchor="middle" >Open Harbor</text><text x="864" y="243" class="s" font-size="11" font-weight="500" fill="#385a7a" text-anchor="middle" >Freelance 3D · SWE / AI</text>
+
+</svg>

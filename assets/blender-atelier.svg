@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 326" width="1000" height="326" role="img" aria-label="Blender 3D Atelier drafting sheet">
+<title>Blender 3D Atelier drafting sheet</title>
+<defs>
+<style>.f{font-family:Georgia, 'Times New Roman', serif;}.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;}.flow{animation:fw 2.6s linear infinite}@keyframes fw{from{stroke-dashoffset:16}to{stroke-dashoffset:0}}.breathe{animation:br 3.6s ease-in-out infinite;transform-origin:832px 170px}@keyframes br{0%,100%{transform:translateY(0)}50%{transform:translateY(-3.5px)}}.armL{animation:al 3.6s ease-in-out infinite;transform-origin:814px 128px}@keyframes al{0%,100%{transform:rotate(0deg)}50%{transform:rotate(6deg)}}.armR{animation:ar 3.6s ease-in-out infinite;transform-origin:850px 128px}@keyframes ar{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-6deg)}}.joint{animation:jt 2.8s ease-in-out infinite}@keyframes jt{0%,100%{opacity:1}50%{opacity:.35}}</style>
+
+  <radialGradient id="pg_ba" cx="50%" cy="46%" r="68%">
+    <stop offset="0%" stop-color="#f3ead7"/>
+    <stop offset="76%" stop-color="#f3ead7"/>
+    <stop offset="100%" stop-color="#dfd0b2"/>
+  </radialGradient>
+  <pattern id="dgrid_ba" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#c8bca4" stroke-width="0.52" opacity="0.55"/>
+  </pattern>
+  <pattern id="dmaj_ba" width="120" height="120" patternUnits="userSpaceOnUse">
+    <rect width="120" height="120" fill="url(#dgrid_ba)"/>
+    <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#c8bca4" stroke-width="0.85" opacity="0.72"/>
+  </pattern>
+  <pattern id="hatch_ba" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#16304a" stroke-width="0.85" opacity="0.42"/>
+  </pattern>
+  <pattern id="redHatch_ba" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#c44528" stroke-width="0.85" opacity="0.36"/>
+  </pattern>
+  <pattern id="tealHatch_ba" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#2f7a6d" stroke-width="0.85" opacity="0.35"/>
+  </pattern>
+
+  <clipPath id="isoWipe">
+    <rect x="352" y="64" width="140" height="174">
+      <animate attributeName="width" values="18;278;278;18;18" keyTimes="0;0.42;0.55;0.92;1"
+               dur="8s" calcMode="spline" keySplines="0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1; 0 0 1 1" repeatCount="indefinite"/>
+    </rect>
+  </clipPath>
+
+</defs>
+
+
+<rect width="1000" height="326" rx="3" fill="url(#pg_ba)"/>
+<rect x="16" y="16" width="968" height="294" fill="url(#dmaj_ba)"/>
+<rect x="8" y="8" width="984" height="310" fill="none" stroke="#16304a" stroke-width="1.6"/>
+<rect x="16" y="16" width="968" height="294" fill="none" stroke="#16304a" stroke-width="0.8"/>
+<text x="96.7" y="316.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">A</text><line x1="177.3" y1="8" x2="177.3" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="177.3" y1="310" x2="177.3" y2="318" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="258.0" y="316.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">B</text><line x1="338.7" y1="8" x2="338.7" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="338.7" y1="310" x2="338.7" y2="318" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="419.3" y="316.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">C</text><line x1="500.0" y1="8" x2="500.0" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="500.0" y1="310" x2="500.0" y2="318" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="580.7" y="316.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">D</text><line x1="661.3" y1="8" x2="661.3" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="661.3" y1="310" x2="661.3" y2="318" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="742.0" y="316.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">E</text><line x1="822.7" y1="8" x2="822.7" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="822.7" y1="310" x2="822.7" y2="318" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="903.3" y="316.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">F</text>
+<line x1="8" y1="64" x2="14" y2="64" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="64" x2="992" y2="64" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="100" x2="14" y2="100" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="100" x2="992" y2="100" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="136" x2="14" y2="136" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="136" x2="992" y2="136" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="172" x2="14" y2="172" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="172" x2="992" y2="172" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="208" x2="14" y2="208" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="208" x2="992" y2="208" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="244" x2="14" y2="244" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="244" x2="992" y2="244" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="280" x2="14" y2="280" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="280" x2="992" y2="280" stroke="#7893ab" stroke-width="0.6"/>
+<!-- Corner optical crop crosshairs -->
+<circle cx="12" cy="12" r="1.4" fill="#c44528"/><circle cx="988" cy="12" r="1.4" fill="#c44528"/>
+<circle cx="12" cy="314" r="1.4" fill="#c44528"/><circle cx="988" cy="314" r="1.4" fill="#c44528"/>
+<!-- Top Folio Header Band -->
+<line x1="16" y1="42" x2="984" y2="42" stroke="#16304a" stroke-width="1"/>
+<rect x="16" y="16" width="112" height="26" fill="#16304a"/>
+<text x="72" y="33" class="m" font-size="10.5" font-weight="700" fill="#f3ead7" text-anchor="middle" letter-spacing="1.4">SHEET 04</text>
+<text x="142" y="33" class="m" font-size="11.5" font-weight="700" fill="#16304a" text-anchor="start" letter-spacing="1.35">BLENDER 3D ATELIER  //  ORTHOGRAPHIC &amp; RIGGING DRAFTING</text>
+<text x="972" y="33" class="m" font-size="9.8" font-weight="600" fill="#385a7a" text-anchor="end" letter-spacing="1">BLENDER · THREE.JS</text>
+
+<line x1="340" y1="42" x2="340" y2="310" stroke="#16304a" stroke-width="1"/>
+<line x1="668" y1="42" x2="668" y2="310" stroke="#16304a" stroke-width="1"/>
+
+<text x="34" y="68" class="m" font-size="9.5" font-weight="800" fill="#c44528" text-anchor="start" letter-spacing="1">FIG. 4A  ·  ORTHOGRAPHIC EXTERIOR</text>
+<line x1="56" y1="78" x2="284" y2="78" stroke="#7893ab" stroke-width="0.8"/>
+<line x1="56" y1="74" x2="56" y2="82" stroke="#7893ab" stroke-width="0.8"/>
+<line x1="284" y1="74" x2="284" y2="82" stroke="#7893ab" stroke-width="0.8"/>
+<text x="170" y="76" class="m" font-size="7" font-weight="700" fill="#385a7a" text-anchor="middle" >TOP PLAN · QUAD TOPOLOGY</text>
+<rect x="56" y="86" width="228" height="42" fill="#e8dbc2" stroke="#16304a" stroke-width="1.2"/>
+<rect x="122" y="94" width="96" height="26" fill="url(#hatch_ba)" stroke="#16304a" stroke-width="1"/>
+<line x1="56"  y1="128" x2="56"  y2="162" stroke="#c44528" stroke-width="0.9" stroke-dasharray="4 3" class="flow"/>
+<line x1="122" y1="128" x2="122" y2="148" stroke="#c44528" stroke-width="0.9" stroke-dasharray="4 3" class="flow"/>
+<line x1="218" y1="128" x2="218" y2="148" stroke="#c44528" stroke-width="0.9" stroke-dasharray="4 3" class="flow"/>
+<line x1="284" y1="128" x2="284" y2="162" stroke="#c44528" stroke-width="0.9" stroke-dasharray="4 3" class="flow"/>
+<rect x="56" y="162" width="228" height="58" fill="#f3ead7" stroke="#16304a" stroke-width="1.4"/>
+<rect x="122" y="148" width="96" height="72" fill="#e8dbc2" stroke="#16304a" stroke-width="1.5"/>
+<g stroke="#16304a" stroke-width="0.9" fill="none">
+  <rect x="70" y="174" width="18" height="14"/><rect x="94" y="174" width="18" height="14"/>
+  <rect x="70" y="194" width="18" height="14"/><rect x="94" y="194" width="18" height="14"/>
+  <rect x="228" y="174" width="18" height="14"/><rect x="252" y="174" width="18" height="14"/>
+  <rect x="228" y="194" width="18" height="14"/><rect x="252" y="194" width="18" height="14"/>
+  <rect x="150" y="184" width="40" height="36" stroke="#c44528" stroke-width="1.3"/>
+</g>
+<line x1="36" y1="220" x2="314" y2="220" stroke="#16304a" stroke-width="1.8"/>
+<text x="302" y="215" class="m" font-size="7.5" font-weight="700" fill="#c44528" text-anchor="middle" >+X</text>
+<text x="34" y="252" class="f" font-size="16" font-weight="700" fill="#16304a" text-anchor="start" >Architectural 3D Modeling</text>
+<text x="34" y="272" class="s" font-size="11.5" font-weight="400" fill="#385a7a" text-anchor="start" >Solo freelance campus exteriors built from</text>
+<text x="34" y="288" class="s" font-size="11.5" font-weight="400" fill="#385a7a" text-anchor="start" >orthographic plans with clean topology.</text>
+
+<text x="358" y="68" class="m" font-size="9.5" font-weight="800" fill="#c44528" text-anchor="start" letter-spacing="1">FIG. 4B  ·  WIREFRAME / SHADED PASS</text>
+<rect x="358" y="82" width="292" height="144" fill="#e8dbc2" stroke="#16304a" stroke-width="1"/>
+<line x1="376" y1="212" x2="376" y2="196" stroke="#16304a" stroke-width="1.1"/>
+<line x1="376" y1="212" x2="392" y2="212" stroke="#c44528" stroke-width="1.1"/>
+<text x="376" y="193" class="m" font-size="7" font-weight="700" fill="#16304a" text-anchor="middle" >Z</text><text x="397" y="214" class="m" font-size="7" font-weight="700" fill="#c44528" text-anchor="middle" >X</text>
+<text x="638" y="96" class="m" font-size="7.5" font-weight="700" fill="#385a7a" text-anchor="end" >ORTHO</text>
+
+<g fill="none" stroke="#385a7a" stroke-width="1.05" stroke-linejoin="round">
+  <polygon points="504,132 580,170 504,208 428,170"/>
+  <polyline points="428,170 428,184 504,222 580,184 580,170"/>
+  <line x1="504" y1="208" x2="504" y2="222"/>
+  <polygon points="504,92 542,111 504,130 466,111"/>
+  <polyline points="466,111 466,168 504,187 542,168 542,111"/>
+  <line x1="504" y1="130" x2="504" y2="187"/>
+  <g stroke="#c44528" stroke-width="1.3">
+    <polygon points="504,154 526,165 504,176 482,165"/>
+    <polyline points="482,165 482,186 504,197 526,186 526,165"/>
+    <line x1="504" y1="176" x2="504" y2="197"/>
+  </g>
+</g>
+<g clip-path="url(#isoWipe)" stroke="#16304a" stroke-width="1.2" stroke-linejoin="round">
+  <polygon points="504,132 580,170 504,208 428,170" fill="#f3ead7"/>
+  <polygon points="428,170 504,208 504,222 428,184" fill="#e8dbc2"/>
+  <polygon points="580,170 504,208 504,222 580,184" fill="url(#hatch_ba)"/>
+  <polygon points="504,92 542,111 504,130 466,111" fill="#f3ead7"/>
+  <polygon points="466,111 504,130 504,187 466,168" fill="#e8dbc2"/>
+  <polygon points="542,111 504,130 504,187 542,168" fill="url(#hatch_ba)"/>
+  <polygon points="504,154 526,165 504,176 482,165" fill="#f3ead7"/>
+  <polygon points="482,165 504,176 504,197 482,186" fill="url(#redHatch_ba)" stroke="#c44528"/>
+  <polygon points="526,165 504,176 504,197 526,186" fill="#c44528" stroke="#16304a"/>
+</g>
+<line x1="504" y1="82" x2="504" y2="226" stroke="#c44528" stroke-width="1.6">
+  <animate attributeName="x1" values="370;630;630;370;370" keyTimes="0;0.42;0.55;0.92;1"
+           dur="8s" calcMode="spline" keySplines="0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1; 0 0 1 1" repeatCount="indefinite"/>
+  <animate attributeName="x2" values="370;630;630;370;370" keyTimes="0;0.42;0.55;0.92;1"
+           dur="8s" calcMode="spline" keySplines="0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1; 0 0 1 1" repeatCount="indefinite"/>
+</line>
+<text x="358" y="252" class="f" font-size="16" font-weight="700" fill="#16304a" text-anchor="start" >Blender 3D &amp; Three.js</text>
+<text x="358" y="272" class="s" font-size="11.5" font-weight="400" fill="#385a7a" text-anchor="start" >Real-time viewport lighting, shader nodes,</text>
+<text x="358" y="288" class="s" font-size="11.5" font-weight="400" fill="#385a7a" text-anchor="start" >and 2-day hands-on workshops (50–80 students).</text>
+
+<text x="686" y="68" class="m" font-size="9.5" font-weight="800" fill="#c44528" text-anchor="start" letter-spacing="1">FIG. 4C  ·  ARMATURE &amp; IK RIGGING</text>
+<rect x="686" y="82" width="280" height="144" fill="#e8dbc2" stroke="#16304a" stroke-width="1"/>
+<line x1="826" y1="88" x2="826" y2="220" stroke="#7893ab" stroke-width="0.8" stroke-dasharray="4 3"/>
+<line x1="726" y1="212" x2="926" y2="212" stroke="#16304a" stroke-width="1.2"/>
+<text x="702" y="100" class="m" font-size="7.5" font-weight="700" fill="#c44528" text-anchor="start" >IK: ON</text><text x="954" y="100" class="m" font-size="7.5" font-weight="700" fill="#385a7a" text-anchor="end" >FBX</text>
+
+<g class="breathe">
+  <circle cx="826" cy="102" r="10" fill="#f3ead7" stroke="#16304a" stroke-width="1.4"/>
+  <polygon points="826,114 832,128 826,154 820,128" fill="#f3ead7" stroke="#16304a" stroke-width="1.4"/>
+  <polygon points="826,154 831,164 826,174 821,164" fill="url(#redHatch_ba)" stroke="#c44528" stroke-width="1.3"/>
+  <line x1="808" y1="126" x2="844" y2="126" stroke="#16304a" stroke-width="1.5"/>
+  <g class="armL">
+    <polygon points="808,126 792,146 797,150 812,130" fill="#f3ead7" stroke="#16304a" stroke-width="1.2"/>
+    <polygon points="794,148 784,172 789,174 798,150" fill="#f3ead7" stroke="#385a7a" stroke-width="1.2"/>
+    <circle cx="786" cy="173" r="3.5" fill="#c44528" class="joint"/>
+  </g>
+  <g class="armR">
+    <polygon points="844,126 860,146 855,150 840,130" fill="#f3ead7" stroke="#16304a" stroke-width="1.2"/>
+    <polygon points="858,148 868,172 863,174 854,150" fill="#f3ead7" stroke="#385a7a" stroke-width="1.2"/>
+    <circle cx="866" cy="173" r="3.5" fill="#c44528" class="joint"/>
+  </g>
+  <circle cx="826" cy="126" r="3" fill="#c44528"/>
+  <circle cx="826" cy="154" r="3" fill="#16304a"/>
+</g>
+<polygon points="818,174 812,196 816,212 822,196" fill="#f3ead7" stroke="#16304a" stroke-width="1.2"/>
+<polygon points="834,174 840,196 836,212 830,196" fill="#f3ead7" stroke="#16304a" stroke-width="1.2"/>
+<circle cx="816" cy="212" r="3" fill="#c44528"/>
+<circle cx="836" cy="212" r="3" fill="#c44528"/>
+
+<text x="686" y="252" class="f" font-size="16" font-weight="700" fill="#16304a" text-anchor="start" >Character Rigging &amp; Motion</text>
+<text x="686" y="272" class="s" font-size="11.5" font-weight="400" fill="#385a7a" text-anchor="start" >Mixamo FBX retargeting, custom IK/FK</text>
+<text x="686" y="288" class="s" font-size="11.5" font-weight="400" fill="#385a7a" text-anchor="start" >armatures &amp; stylized character workflows.</text>
+
+</svg>

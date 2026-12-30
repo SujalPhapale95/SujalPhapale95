@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 504" width="1000" height="504" role="img" aria-label="Animated 4-floor architectural lighthouse cross-section with interior room drawings and ascending indicator">
+<title>Animated 4-floor architectural lighthouse cross-section with interior room drawings and ascending indicator</title>
+<defs>
+<style>.f{font-family:Georgia, 'Times New Roman', serif;}.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;}.ringSlow{animation:sp 42s linear infinite;transform-origin:232px 122px}.ringRev{animation:spr 56s linear infinite;transform-origin:232px 122px}@keyframes sp{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}@keyframes spr{from{transform:rotate(360deg)}to{transform:rotate(0deg)}}.csBeamL{animation:cbL 7s ease-in-out infinite}@keyframes cbL{0%,100%{opacity:.78}50%{opacity:.22}}.csBeamR{animation:cbR 7s ease-in-out infinite}@keyframes cbR{0%,100%{opacity:.22}50%{opacity:.78}}.ray{animation:ry 4.2s ease-in-out infinite}@keyframes ry{0%,100%{opacity:.78}50%{opacity:.25}}.lens{animation:ln 3.6s ease-in-out infinite}@keyframes ln{0%,100%{opacity:1}50%{opacity:.52}}.flow{animation:fw 2.2s linear infinite}@keyframes fw{from{stroke-dashoffset:18}to{stroke-dashoffset:0}}.nodeP{animation:np 2.6s ease-in-out infinite}@keyframes np{0%,100%{opacity:.85}50%{opacity:.15}}</style>
+
+  <radialGradient id="pg_cs" cx="50%" cy="46%" r="68%">
+    <stop offset="0%" stop-color="#f3ead7"/>
+    <stop offset="76%" stop-color="#f3ead7"/>
+    <stop offset="100%" stop-color="#dfd0b2"/>
+  </radialGradient>
+  <pattern id="dgrid_cs" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#c8bca4" stroke-width="0.52" opacity="0.55"/>
+  </pattern>
+  <pattern id="dmaj_cs" width="120" height="120" patternUnits="userSpaceOnUse">
+    <rect width="120" height="120" fill="url(#dgrid_cs)"/>
+    <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#c8bca4" stroke-width="0.85" opacity="0.72"/>
+  </pattern>
+  <pattern id="hatch_cs" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#16304a" stroke-width="0.85" opacity="0.42"/>
+  </pattern>
+  <pattern id="redHatch_cs" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#c44528" stroke-width="0.85" opacity="0.36"/>
+  </pattern>
+  <pattern id="tealHatch_cs" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#2f7a6d" stroke-width="0.85" opacity="0.35"/>
+  </pattern>
+
+  <filter id="csBlur" x="-25%" y="-35%" width="150%" height="170%"><feGaussianBlur stdDeviation="5"/></filter>
+  <linearGradient id="csBL" x1="1" y1="0.5" x2="0" y2="0.5">
+    <stop offset="0%" stop-color="#efa64f" stop-opacity="0.54"/>
+    <stop offset="45%" stop-color="#c44528" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#c44528" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="csBR" x1="0" y1="0.5" x2="1" y2="0.5">
+    <stop offset="0%" stop-color="#efa64f" stop-opacity="0.50"/>
+    <stop offset="45%" stop-color="#c44528" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#c44528" stop-opacity="0"/>
+  </linearGradient>
+
+</defs>
+
+
+<rect width="1000" height="504" rx="3" fill="url(#pg_cs)"/>
+<rect x="16" y="16" width="968" height="472" fill="url(#dmaj_cs)"/>
+<rect x="8" y="8" width="984" height="488" fill="none" stroke="#16304a" stroke-width="1.6"/>
+<rect x="16" y="16" width="968" height="472" fill="none" stroke="#16304a" stroke-width="0.8"/>
+<text x="96.7" y="494.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">A</text><line x1="177.3" y1="8" x2="177.3" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="177.3" y1="488" x2="177.3" y2="496" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="258.0" y="494.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">B</text><line x1="338.7" y1="8" x2="338.7" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="338.7" y1="488" x2="338.7" y2="496" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="419.3" y="494.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">C</text><line x1="500.0" y1="8" x2="500.0" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="500.0" y1="488" x2="500.0" y2="496" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="580.7" y="494.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">D</text><line x1="661.3" y1="8" x2="661.3" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="661.3" y1="488" x2="661.3" y2="496" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="742.0" y="494.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">E</text><line x1="822.7" y1="8" x2="822.7" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="822.7" y1="488" x2="822.7" y2="496" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="903.3" y="494.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">F</text>
+<line x1="8" y1="64" x2="14" y2="64" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="64" x2="992" y2="64" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="100" x2="14" y2="100" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="100" x2="992" y2="100" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="136" x2="14" y2="136" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="136" x2="992" y2="136" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="172" x2="14" y2="172" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="172" x2="992" y2="172" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="208" x2="14" y2="208" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="208" x2="992" y2="208" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="244" x2="14" y2="244" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="244" x2="992" y2="244" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="280" x2="14" y2="280" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="280" x2="992" y2="280" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="316" x2="14" y2="316" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="316" x2="992" y2="316" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="352" x2="14" y2="352" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="352" x2="992" y2="352" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="388" x2="14" y2="388" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="388" x2="992" y2="388" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="424" x2="14" y2="424" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="424" x2="992" y2="424" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="460" x2="14" y2="460" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="460" x2="992" y2="460" stroke="#7893ab" stroke-width="0.6"/>
+<!-- Corner optical crop crosshairs -->
+<circle cx="12" cy="12" r="1.4" fill="#c44528"/><circle cx="988" cy="12" r="1.4" fill="#c44528"/>
+<circle cx="12" cy="492" r="1.4" fill="#c44528"/><circle cx="988" cy="492" r="1.4" fill="#c44528"/>
+<!-- Top Folio Header Band -->
+<line x1="16" y1="42" x2="984" y2="42" stroke="#16304a" stroke-width="1"/>
+<rect x="16" y="16" width="112" height="26" fill="#16304a"/>
+<text x="72" y="33" class="m" font-size="10.5" font-weight="700" fill="#f3ead7" text-anchor="middle" letter-spacing="1.4">SHEET 01</text>
+<text x="142" y="33" class="m" font-size="11.5" font-weight="700" fill="#16304a" text-anchor="start" letter-spacing="1.35">LIGHTHOUSE SECTION  //  CRAFT &amp; TECHNICAL ANATOMY</text>
+<text x="972" y="33" class="m" font-size="9.8" font-weight="600" fill="#385a7a" text-anchor="end" letter-spacing="1">ELEVATION A-A  ·  1:50</text>
+
+<g filter="url(#csBlur)">
+  <polygon points="214,112 64,66 64,178 214,132" fill="url(#csBL)" class="csBeamL"/>
+  <polygon points="250,112 344,86 344,158 250,132" fill="url(#csBR)" class="csBeamR"/>
+</g>
+
+<g class="ringSlow">
+  <circle cx="232" cy="122" r="76" fill="none" stroke="#7893ab" stroke-width="0.95" stroke-dasharray="8 6"/>
+  <circle cx="308" cy="122" r="2.5" fill="#c44528"/>
+</g>
+<g class="ringRev">
+  <circle cx="232" cy="122" r="124" fill="none" stroke="#7893ab" stroke-width="0.75" stroke-dasharray="16 8 3 8"/>
+</g>
+<path d="M 70 66 A 172 172 0 0 0 70 178" fill="none" stroke="#c44528" stroke-width="1.2"/>
+<polygon points="70,62 66,71 74,71" fill="#c44528"/>
+<polygon points="70,182 66,173 74,173" fill="#c44528"/>
+<text x="44" y="126" class="m" font-size="10" font-weight="700" fill="#c44528" text-anchor="middle" >40°</text>
+
+<g><line x1="210.0" y1="117.0" x2="62.0" y2="63.0" stroke="#c44528" stroke-width="1.05" class="ray" style="animation-delay:0.75s"/><line x1="254.0" y1="117.0" x2="346.0" y2="85.6" stroke="#c44528" stroke-width="0.95" class="ray" style="animation-delay:0.75s"/><line x1="210.0" y1="118.8" x2="62.0" y2="84.6" stroke="#c44528" stroke-width="1.05" class="ray" style="animation-delay:0.50s"/><line x1="254.0" y1="118.8" x2="346.0" y2="98.9" stroke="#c44528" stroke-width="0.95" class="ray" style="animation-delay:0.50s"/><line x1="210.0" y1="120.5" x2="62.0" y2="105.0" stroke="#c44528" stroke-width="1.05" class="ray" style="animation-delay:0.25s"/><line x1="254.0" y1="120.5" x2="346.0" y2="111.5" stroke="#c44528" stroke-width="0.95" class="ray" style="animation-delay:0.25s"/><line x1="210.0" y1="122.0" x2="62.0" y2="122.0" stroke="#c44528" stroke-width="1.05" class="ray" style="animation-delay:0.00s"/><line x1="254.0" y1="122.0" x2="346.0" y2="122.0" stroke="#c44528" stroke-width="0.95" class="ray" style="animation-delay:0.00s"/><line x1="210.0" y1="123.5" x2="62.0" y2="139.0" stroke="#c44528" stroke-width="1.05" class="ray" style="animation-delay:0.25s"/><line x1="254.0" y1="123.5" x2="346.0" y2="132.5" stroke="#c44528" stroke-width="0.95" class="ray" style="animation-delay:0.25s"/><line x1="210.0" y1="125.2" x2="62.0" y2="159.4" stroke="#c44528" stroke-width="1.05" class="ray" style="animation-delay:0.50s"/><line x1="254.0" y1="125.2" x2="346.0" y2="145.1" stroke="#c44528" stroke-width="0.95" class="ray" style="animation-delay:0.50s"/><line x1="210.0" y1="127.0" x2="62.0" y2="181.0" stroke="#c44528" stroke-width="1.05" class="ray" style="animation-delay:0.75s"/><line x1="254.0" y1="127.0" x2="346.0" y2="158.4" stroke="#c44528" stroke-width="0.95" class="ray" style="animation-delay:0.75s"/></g>
+<line x1="232" y1="54" x2="232" y2="472" stroke="#7893ab" stroke-width="0.9" stroke-dasharray="10 4 2 4"/>
+
+<line x1="232" y1="58" x2="232" y2="78" stroke="#16304a" stroke-width="2"/>
+<circle cx="232" cy="78" r="3.5" fill="#f3ead7" stroke="#16304a" stroke-width="1.5"/>
+<path d="M 208 102 Q 232 76 256 102 Z" fill="url(#hatch_cs)" stroke="#16304a" stroke-width="1.6"/>
+<rect x="210" y="102" width="44" height="40" fill="#f3ead7" stroke="#16304a" stroke-width="1.5"/>
+<g class="lens">
+  <ellipse cx="232" cy="122" rx="14" ry="16" fill="url(#redHatch_cs)" stroke="#c44528" stroke-width="1.8"/>
+  <ellipse cx="232" cy="122" rx="8" ry="11" fill="none" stroke="#c44528" stroke-width="1.2"/>
+  <ellipse cx="232" cy="122" rx="3.5" ry="5" fill="#c44528"/>
+</g>
+<rect x="196" y="142" width="72" height="7" fill="#e8dbc2" stroke="#16304a" stroke-width="1.4"/>
+<rect x="198" y="132" width="68" height="10" fill="none" stroke="#16304a" stroke-width="1"/>
+<line x1="210" y1="132" x2="210" y2="142" stroke="#16304a" stroke-width="0.9"/>
+<line x1="232"    y1="132" x2="232"    y2="142" stroke="#16304a" stroke-width="0.9"/>
+<line x1="254" y1="132" x2="254" y2="142" stroke="#16304a" stroke-width="0.9"/>
+
+<polygon points="202,149 262,149 284,444 180,444" fill="url(#hatch_cs)" stroke="#16304a" stroke-width="1.8"/>
+<polygon points="211,156 253,156 270,444 194,444" fill="#f3ead7" stroke="#16304a" stroke-width="1.2"/>
+
+<!-- Keeper Cottage Annex on Right Base -->
+<rect x="278" y="394" width="46" height="50" fill="#e8dbc2" stroke="#16304a" stroke-width="1.3"/>
+<polygon points="276,394 328,394 318,382 276,382" fill="url(#hatch_cs)" stroke="#16304a" stroke-width="1.2"/>
+<rect x="294" y="414" width="12" height="16" fill="#f3ead7" stroke="#16304a" stroke-width="1"/>
+
+<line x1="207" y1="242" x2="257" y2="242" stroke="#16304a" stroke-width="2.2"/>
+<line x1="201" y1="336" x2="263" y2="336" stroke="#16304a" stroke-width="2.2"/>
+<line x1="195" y1="430" x2="269" y2="430" stroke="#16304a" stroke-width="2.2"/>
+
+<rect x="229" y="156" width="6" height="274" fill="#e8dbc2" stroke="#16304a" stroke-width="1"/>
+<path d="M 208 212 Q 232 196 256 184" fill="none" stroke="#16304a" stroke-width="1.25"/><path d="M 208 224 Q 232 208 256 196" fill="none" stroke="#16304a" stroke-width="1.05"/><line x1="214" y1="208.9" x2="214" y2="219.9" stroke="#385a7a" stroke-width="0.75"/><line x1="221" y1="205.2" x2="221" y2="216.2" stroke="#385a7a" stroke-width="0.75"/><line x1="228" y1="201.6" x2="228" y2="212.6" stroke="#385a7a" stroke-width="0.75"/><line x1="235" y1="198.0" x2="235" y2="209.0" stroke="#385a7a" stroke-width="0.75"/><line x1="242" y1="194.3" x2="242" y2="205.3" stroke="#385a7a" stroke-width="0.75"/><line x1="249" y1="190.7" x2="249" y2="201.7" stroke="#385a7a" stroke-width="0.75"/><path d="M 208 298 Q 232 282 256 270" fill="none" stroke="#16304a" stroke-width="1.25"/><path d="M 208 310 Q 232 294 256 282" fill="none" stroke="#16304a" stroke-width="1.05"/><line x1="214" y1="294.9" x2="214" y2="305.9" stroke="#385a7a" stroke-width="0.75"/><line x1="221" y1="291.2" x2="221" y2="302.2" stroke="#385a7a" stroke-width="0.75"/><line x1="228" y1="287.6" x2="228" y2="298.6" stroke="#385a7a" stroke-width="0.75"/><line x1="235" y1="284.0" x2="235" y2="295.0" stroke="#385a7a" stroke-width="0.75"/><line x1="242" y1="280.3" x2="242" y2="291.3" stroke="#385a7a" stroke-width="0.75"/><line x1="249" y1="276.7" x2="249" y2="287.7" stroke="#385a7a" stroke-width="0.75"/><path d="M 208 384 Q 232 368 256 356" fill="none" stroke="#16304a" stroke-width="1.25"/><path d="M 208 396 Q 232 380 256 368" fill="none" stroke="#16304a" stroke-width="1.05"/><line x1="214" y1="380.9" x2="214" y2="391.9" stroke="#385a7a" stroke-width="0.75"/><line x1="221" y1="377.2" x2="221" y2="388.2" stroke="#385a7a" stroke-width="0.75"/><line x1="228" y1="373.6" x2="228" y2="384.6" stroke="#385a7a" stroke-width="0.75"/><line x1="235" y1="370.0" x2="235" y2="381.0" stroke="#385a7a" stroke-width="0.75"/><line x1="242" y1="366.3" x2="242" y2="377.3" stroke="#385a7a" stroke-width="0.75"/><line x1="249" y1="362.7" x2="249" y2="373.7" stroke="#385a7a" stroke-width="0.75"/>
+
+  <!-- Level III Watch Room: tiny API server rack + console -->
+  <rect x="240" y="218" width="13" height="22" fill="#e8dbc2" stroke="#16304a" stroke-width="0.9"/>
+  <line x1="242" y1="223" x2="251" y2="223" stroke="#c44528" stroke-width="1"/>
+  <line x1="242" y1="228" x2="251" y2="228" stroke="#385a7a" stroke-width="0.9"/>
+  <line x1="242" y1="233" x2="251" y2="233" stroke="#385a7a" stroke-width="0.9"/>
+  <!-- Level II Drafting Table: angled easel & tiny wireframe cube -->
+  <line x1="207" y1="335" x2="222" y2="322" stroke="#16304a" stroke-width="1.1"/>
+  <line x1="214" y1="329" x2="214" y2="335" stroke="#16304a" stroke-width="1"/>
+  <rect x="242" y="316" width="11" height="11" fill="none" stroke="#c44528" stroke-width="1"/>
+  <!-- Level I Engine Room: twin cloud/network patch cabinets -->
+  <rect x="202" y="402" width="14" height="26" fill="url(#hatch_cs)" stroke="#16304a" stroke-width="0.9"/>
+  <rect x="247" y="402" width="14" height="26" fill="url(#hatch_cs)" stroke="#16304a" stroke-width="0.9"/>
+
+<!-- Smooth Ascending Energy Indicator Traveling Up the Central Shaft (Level I -> Level IV) -->
+<circle cx="232" cy="422" r="3.8" fill="#c44528" stroke="#f3ead7" stroke-width="1.2">
+  <animate attributeName="cy" values="424;328;232;162;424" keyTimes="0;0.3;0.6;0.88;1" dur="9s" repeatCount="indefinite"
+           calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
+</circle>
+
+<line x1="80" y1="149" x2="176" y2="149" stroke="#7893ab" stroke-width="0.65" stroke-dasharray="3 3"/><polygon points="94,149 90,143 98,143" fill="#16304a"/><text x="84" y="146" class="m" font-size="7.5" font-weight="600" fill="#385a7a" text-anchor="end" >+24.0m</text><line x1="80" y1="242" x2="176" y2="242" stroke="#7893ab" stroke-width="0.65" stroke-dasharray="3 3"/><polygon points="94,242 90,236 98,236" fill="#16304a"/><text x="84" y="239" class="m" font-size="7.5" font-weight="600" fill="#385a7a" text-anchor="end" >+16.0m</text><line x1="80" y1="336" x2="176" y2="336" stroke="#7893ab" stroke-width="0.65" stroke-dasharray="3 3"/><polygon points="94,336 90,330 98,330" fill="#16304a"/><text x="84" y="333" class="m" font-size="7.5" font-weight="600" fill="#385a7a" text-anchor="end" >+8.0m</text><line x1="80" y1="444" x2="176" y2="444" stroke="#7893ab" stroke-width="0.65" stroke-dasharray="3 3"/><polygon points="94,444 90,438 98,438" fill="#16304a"/><text x="84" y="441" class="m" font-size="7.5" font-weight="600" fill="#385a7a" text-anchor="end" >±0.0m</text>
+<path d="M 38 444 L 116 426 L 166 432 L 180 444 L 328 444 L 352 436 L 378 444 L 378 470 L 38 470 Z" fill="url(#hatch_cs)" stroke="#16304a" stroke-width="1.4"/>
+<line x1="38" y1="444" x2="378" y2="444" stroke="#16304a" stroke-width="1.6"/>
+
+<line x1="36" y1="102" x2="36" y2="444" stroke="#385a7a" stroke-width="0.9"/>
+<line x1="30" y1="102" x2="42" y2="102" stroke="#385a7a" stroke-width="1"/>
+<line x1="30" y1="444" x2="42" y2="444" stroke="#385a7a" stroke-width="1"/>
+<text x="29" y="276" class="m" font-size="8.8" fill="#385a7a" text-anchor="middle" transform="rotate(-90 29 276)" letter-spacing="1.2">FULL-STACK ELEVATION</text>
+
+<circle cx="272" cy="122" r="5.5" fill="none" stroke="#c44528" stroke-width="1" class="nodeP" style="animation-delay:0.0s"/><circle cx="272" cy="122" r="3" fill="#c44528"/><line x1="272" y1="122" x2="418" y2="122" stroke="#c44528" stroke-width="1.2" stroke-dasharray="5 4" class="flow"/><polygon points="414,118.5 422,122 414,125.5" fill="#c44528"/><line x1="434" y1="90" x2="434" y2="160" stroke="#c44528" stroke-width="2.5"/><text x="450" y="104" class="m" font-size="10" font-weight="700" fill="#c44528" text-anchor="start" letter-spacing="1.4">LEVEL IV  ·  FRESNEL LENS</text><text x="450" y="126" class="f" font-size="18.5" font-weight="700" fill="#16304a" text-anchor="start" >AI, Deep Learning &amp; RAG</text><text x="450" y="144" class="m" font-size="11" font-weight="600" fill="#c44528" text-anchor="start" >PyTorch  ·  TensorFlow  ·  LangChain  ·  ChromaDB  ·  Hugging Face</text><text x="450" y="160" class="s" font-size="12" font-weight="400" fill="#16304a" text-anchor="start" opacity="0.82">Neural phishing classifiers, context-grounded PDF retrieval &amp; transformer labs.</text><circle cx="278" cy="222" r="5.5" fill="none" stroke="#16304a" stroke-width="1" class="nodeP" style="animation-delay:0.5s"/><circle cx="278" cy="222" r="3" fill="#16304a"/><line x1="278" y1="222" x2="418" y2="222" stroke="#16304a" stroke-width="1.2" stroke-dasharray="5 4" class="flow"/><polygon points="414,218.5 422,222 414,225.5" fill="#16304a"/><line x1="434" y1="190" x2="434" y2="260" stroke="#16304a" stroke-width="2.5"/><text x="450" y="204" class="m" font-size="10" font-weight="700" fill="#385a7a" text-anchor="start" letter-spacing="1.4">LEVEL III  ·  WATCH ROOM</text><text x="450" y="226" class="f" font-size="18.5" font-weight="700" fill="#16304a" text-anchor="start" >Backend APIs &amp; Multi-Provider Systems</text><text x="450" y="244" class="m" font-size="11" font-weight="600" fill="#385a7a" text-anchor="start" >Python  ·  FastAPI  ·  PostgreSQL  ·  REST APIs  ·  Next.js  ·  pytest</text><text x="450" y="260" class="s" font-size="12" font-weight="400" fill="#16304a" text-anchor="start" opacity="0.82">Async FastAPI services, live WHOIS/SSL enrichment &amp; BYOK multi-LLM routing.</text><circle cx="286" cy="320" r="5.5" fill="none" stroke="#16304a" stroke-width="1" class="nodeP" style="animation-delay:1.0s"/><circle cx="286" cy="320" r="3" fill="#16304a"/><line x1="286" y1="320" x2="418" y2="320" stroke="#16304a" stroke-width="1.2" stroke-dasharray="5 4" class="flow"/><polygon points="414,316.5 422,320 414,323.5" fill="#16304a"/><line x1="434" y1="288" x2="434" y2="358" stroke="#16304a" stroke-width="2.5"/><text x="450" y="302" class="m" font-size="10" font-weight="700" fill="#385a7a" text-anchor="start" letter-spacing="1.4">LEVEL II  ·  DRAFTING TABLE</text><text x="450" y="324" class="f" font-size="18.5" font-weight="700" fill="#16304a" text-anchor="start" >3D Modeling, Rigging &amp; Design</text><text x="450" y="342" class="m" font-size="11" font-weight="600" fill="#385a7a" text-anchor="start" >Blender  ·  Three.js  ·  Orthographic Modeling  ·  Character Rigs</text><text x="450" y="358" class="s" font-size="12" font-weight="400" fill="#16304a" text-anchor="start" opacity="0.82">Solo freelance architectural exteriors, stylized character rigs &amp; design leadership.</text><circle cx="294" cy="418" r="5.5" fill="none" stroke="#385a7a" stroke-width="1" class="nodeP" style="animation-delay:1.5s"/><circle cx="294" cy="418" r="3" fill="#385a7a"/><line x1="294" y1="418" x2="418" y2="418" stroke="#385a7a" stroke-width="1.2" stroke-dasharray="5 4" class="flow"/><polygon points="414,414.5 422,418 414,421.5" fill="#385a7a"/><line x1="434" y1="386" x2="434" y2="456" stroke="#385a7a" stroke-width="2.5"/><text x="450" y="400" class="m" font-size="10" font-weight="700" fill="#385a7a" text-anchor="start" letter-spacing="1.4">LEVEL I  ·  ENGINE ROOM</text><text x="450" y="422" class="f" font-size="18.5" font-weight="700" fill="#16304a" text-anchor="start" >Cloud, Systems &amp; Networking</text><text x="450" y="440" class="m" font-size="11" font-weight="600" fill="#385a7a" text-anchor="start" >Docker  ·  AWS Cloud  ·  Cisco Networking  ·  GitHub Actions  ·  Alembic</text><text x="450" y="456" class="s" font-size="12" font-weight="400" fill="#16304a" text-anchor="start" opacity="0.82">Containerised services, automated CI/test gates &amp; verified cloud/network foundations.</text>
+
+</svg>

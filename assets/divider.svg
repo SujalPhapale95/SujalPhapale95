@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 28" width="1000" height="28" role="img" aria-label="Engraved nautical compass divider">
+<title>Engraved nautical compass divider</title>
+<defs>
+<style>.f{font-family:Georgia, 'Times New Roman', serif;}.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;}.spin{animation:sp 24s linear infinite;transform-origin:500px 14px}@keyframes sp{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}</style>
+
+</defs>
+
+<line x1="20" y1="14" x2="464" y2="14" stroke="#7893ab" stroke-width="0.9" stroke-dasharray="6 4"/>
+<line x1="536" y1="14" x2="980" y2="14" stroke="#7893ab" stroke-width="0.9" stroke-dasharray="6 4"/>
+<circle cx="476" cy="14" r="2.2" fill="#c44528"/><circle cx="524" cy="14" r="2.2" fill="#c44528"/>
+<g class="spin">
+  <polygon points="500,3 503,11 511,14 503,17 500,25 497,17 489,14 497,11" fill="none" stroke="#c44528" stroke-width="1.2"/>
+  <circle cx="500" cy="14" r="2" fill="#c44528"/>
+</g>
+
+</svg>

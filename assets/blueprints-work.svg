@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 492" width="1000" height="492" role="img" aria-label="Four distinct engineering specification plates with gliding data packets">
+<title>Four distinct engineering specification plates with gliding data packets</title>
+<defs>
+<style>.f{font-family:Georgia, 'Times New Roman', serif;}.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;}.flow{animation:fw 1.8s linear infinite}@keyframes fw{from{stroke-dashoffset:14}to{stroke-dashoffset:0}}.pulse{animation:pl 2.6s ease-in-out infinite}@keyframes pl{0%,100%{opacity:1}50%{opacity:.35}}.cellW{animation:cw 3.2s ease-in-out infinite}@keyframes cw{0%,100%{opacity:.9}50%{opacity:.22}}.reticle{animation:sp 24s linear infinite;transform-origin:500px 236px}@keyframes sp{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}</style>
+
+  <radialGradient id="pg_sp" cx="50%" cy="46%" r="68%">
+    <stop offset="0%" stop-color="#f3ead7"/>
+    <stop offset="76%" stop-color="#f3ead7"/>
+    <stop offset="100%" stop-color="#dfd0b2"/>
+  </radialGradient>
+  <pattern id="dgrid_sp" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#c8bca4" stroke-width="0.52" opacity="0.55"/>
+  </pattern>
+  <pattern id="dmaj_sp" width="120" height="120" patternUnits="userSpaceOnUse">
+    <rect width="120" height="120" fill="url(#dgrid_sp)"/>
+    <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#c8bca4" stroke-width="0.85" opacity="0.72"/>
+  </pattern>
+  <pattern id="hatch_sp" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#16304a" stroke-width="0.85" opacity="0.42"/>
+  </pattern>
+  <pattern id="redHatch_sp" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#c44528" stroke-width="0.85" opacity="0.36"/>
+  </pattern>
+  <pattern id="tealHatch_sp" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#2f7a6d" stroke-width="0.85" opacity="0.35"/>
+  </pattern>
+
+</defs>
+
+
+<rect width="1000" height="492" rx="3" fill="url(#pg_sp)"/>
+<rect x="16" y="16" width="968" height="460" fill="url(#dmaj_sp)"/>
+<rect x="8" y="8" width="984" height="476" fill="none" stroke="#16304a" stroke-width="1.6"/>
+<rect x="16" y="16" width="968" height="460" fill="none" stroke="#16304a" stroke-width="0.8"/>
+<text x="96.7" y="482.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">A</text><line x1="177.3" y1="8" x2="177.3" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="177.3" y1="476" x2="177.3" y2="484" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="258.0" y="482.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">B</text><line x1="338.7" y1="8" x2="338.7" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="338.7" y1="476" x2="338.7" y2="484" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="419.3" y="482.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">C</text><line x1="500.0" y1="8" x2="500.0" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="500.0" y1="476" x2="500.0" y2="484" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="580.7" y="482.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">D</text><line x1="661.3" y1="8" x2="661.3" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="661.3" y1="476" x2="661.3" y2="484" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="742.0" y="482.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">E</text><line x1="822.7" y1="8" x2="822.7" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="822.7" y1="476" x2="822.7" y2="484" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="903.3" y="482.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">F</text>
+<line x1="8" y1="64" x2="14" y2="64" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="64" x2="992" y2="64" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="100" x2="14" y2="100" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="100" x2="992" y2="100" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="136" x2="14" y2="136" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="136" x2="992" y2="136" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="172" x2="14" y2="172" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="172" x2="992" y2="172" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="208" x2="14" y2="208" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="208" x2="992" y2="208" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="244" x2="14" y2="244" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="244" x2="992" y2="244" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="280" x2="14" y2="280" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="280" x2="992" y2="280" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="316" x2="14" y2="316" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="316" x2="992" y2="316" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="352" x2="14" y2="352" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="352" x2="992" y2="352" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="388" x2="14" y2="388" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="388" x2="992" y2="388" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="424" x2="14" y2="424" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="424" x2="992" y2="424" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="460" x2="14" y2="460" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="460" x2="992" y2="460" stroke="#7893ab" stroke-width="0.6"/>
+<!-- Corner optical crop crosshairs -->
+<circle cx="12" cy="12" r="1.4" fill="#c44528"/><circle cx="988" cy="12" r="1.4" fill="#c44528"/>
+<circle cx="12" cy="480" r="1.4" fill="#c44528"/><circle cx="988" cy="480" r="1.4" fill="#c44528"/>
+<!-- Top Folio Header Band -->
+<line x1="16" y1="42" x2="984" y2="42" stroke="#16304a" stroke-width="1"/>
+<rect x="16" y="16" width="112" height="26" fill="#16304a"/>
+<text x="72" y="33" class="m" font-size="10.5" font-weight="700" fill="#f3ead7" text-anchor="middle" letter-spacing="1.4">SHEET 02</text>
+<text x="142" y="33" class="m" font-size="11.5" font-weight="700" fill="#16304a" text-anchor="start" letter-spacing="1.35">ENGINEERING SPECIFICATION PLATES</text>
+<text x="972" y="33" class="m" font-size="9.8" font-weight="600" fill="#385a7a" text-anchor="end" letter-spacing="1">4 FLAGSHIP SYSTEMS + INDEX</text>
+
+<line x1="500" y1="42" x2="500" y2="418" stroke="#16304a" stroke-width="1.1"/>
+<line x1="16" y1="236" x2="984" y2="236" stroke="#16304a" stroke-width="1.1"/>
+<g class="reticle">
+  <circle cx="500" cy="236" r="9" fill="#f3ead7" stroke="#c44528" stroke-width="1.1" stroke-dasharray="4 3"/>
+</g>
+<circle cx="500" cy="236" r="2.2" fill="#c44528"/>
+
+<rect x="28" y="62" width="118" height="134" fill="#e8dbc2" stroke="#16304a" stroke-width="1"/>
+<rect x="38" y="74" width="98" height="18" fill="#f3ead7" stroke="#16304a" stroke-width="1"/>
+<text x="87" y="86.5" class="m" font-size="8.5" font-weight="700" fill="#16304a" text-anchor="middle" >URL INPUT</text>
+<path id="pa1" d="M 87 92 L 87 106 L 114 106 L 114 130 L 87 146" fill="none" stroke="#c44528" stroke-width="1.1" stroke-dasharray="3 2" class="flow"/>
+<path d="M 87 92 L 87 106 L 60 106 L 60 130 L 87 146" fill="none" stroke="#16304a" stroke-width="1.1" stroke-dasharray="3 2" class="flow"/>
+<rect x="38" y="106" width="44" height="22" fill="#f3ead7" stroke="#16304a" stroke-width="1"/><text x="60" y="120" class="m" font-size="8" font-weight="700" fill="#385a7a" text-anchor="middle" >LEX</text>
+<rect x="92" y="106" width="44" height="22" fill="#f3ead7" stroke="#c44528" stroke-width="1"/><text x="114" y="120" class="m" font-size="8" font-weight="700" fill="#c44528" text-anchor="middle" >SSL</text>
+<circle r="3" fill="#c44528"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 87 92 L 87 106 L 114 106 L 114 130 L 87 146"/></circle>
+<circle cx="87" cy="155" r="18" fill="none" stroke="#c44528" stroke-width="1" class="pulse"/>
+<circle cx="87" cy="155" r="14" fill="url(#redHatch_sp)" stroke="#c44528" stroke-width="1.4"/>
+<text x="87" y="158.5" class="m" font-size="8.5" font-weight="700" fill="#c44528" text-anchor="middle" >DNN</text>
+<text x="87" y="186" class="m" font-size="8" font-weight="700" fill="#385a7a" text-anchor="middle" >FIG. 2A · PHISH</text>
+
+<rect x="520" y="62" width="118" height="134" fill="#e8dbc2" stroke="#16304a" stroke-width="1"/>
+<rect x="532" y="74" width="32" height="42" fill="#f3ead7" stroke="#16304a" stroke-width="1.2"/>
+<line x1="538" y1="84" x2="558" y2="84" stroke="#c44528" stroke-width="1.2"/>
+<line x1="538" y1="92" x2="554" y2="92" stroke="#385a7a" stroke-width="1"/>
+<line x1="538" y1="100" x2="558" y2="100" stroke="#385a7a" stroke-width="1"/>
+<path d="M 564 95 L 604 95 L 604 136" fill="none" stroke="#c44528" stroke-width="1.3" stroke-dasharray="4 3" class="flow"/>
+<ellipse cx="604" cy="82" rx="18" ry="6" fill="#f3ead7" stroke="#16304a" stroke-width="1.2"/>
+<path d="M 586 82 L 586 114 A 18 6 0 0 0 622 114 L 622 82" fill="url(#hatch_sp)" stroke="#16304a" stroke-width="1.2"/>
+<ellipse cx="604" cy="98" rx="18" ry="5" fill="none" stroke="#c44528" stroke-width="1.2" class="pulse"/>
+<circle r="3" fill="#c44528"><animateMotion dur="2.8s" repeatCount="indefinite" path="M 564 95 L 604 95 L 604 136"/></circle>
+<rect x="532" y="136" width="94" height="24" fill="#f3ead7" stroke="#c44528" stroke-width="1.2"/>
+<text x="579" y="151.5" class="m" font-size="8" font-weight="700" fill="#c44528" text-anchor="middle" >GROUNDED Q&amp;A</text>
+<text x="579" y="186" class="m" font-size="8" font-weight="700" fill="#385a7a" text-anchor="middle" >FIG. 2B · CHROMA</text>
+
+<rect x="28" y="258" width="118" height="134" fill="#e8dbc2" stroke="#16304a" stroke-width="1"/>
+<rect x="36" y="270" width="28" height="18" fill="#f3ead7" stroke="#16304a" stroke-width="1"/><text x="50" y="282" class="m" font-size="9" font-weight="700" fill="#16304a" text-anchor="middle" >A</text>
+<rect x="73" y="270" width="28" height="18" fill="#f3ead7" stroke="#c44528" stroke-width="1"/><text x="87" y="282" class="m" font-size="9" font-weight="700" fill="#c44528" text-anchor="middle" >B</text>
+<rect x="110" y="270" width="28" height="18" fill="#f3ead7" stroke="#16304a" stroke-width="1"/><text x="124" y="282" class="m" font-size="9" font-weight="700" fill="#16304a" text-anchor="middle" >C</text>
+<line x1="50" y1="288" x2="87" y2="310" stroke="#16304a" stroke-width="1.1" stroke-dasharray="4 3" class="flow"/>
+<line x1="87" y1="288" x2="87" y2="310" stroke="#c44528" stroke-width="1.3" stroke-dasharray="4 3" class="flow"/>
+<line x1="124" y1="288" x2="87" y2="310" stroke="#16304a" stroke-width="1.1" stroke-dasharray="4 3" class="flow"/>
+<rect x="44" y="310" width="86" height="24" fill="#16304a"/>
+<text x="87" y="325.5" class="m" font-size="8.2" font-weight="700" fill="#f3ead7" text-anchor="middle" >BYOK + PGSQL</text>
+<line x1="87" y1="334" x2="87" y2="348" stroke="#c44528" stroke-width="1.3" stroke-dasharray="3 2" class="flow"/>
+<circle r="3" fill="#c44528"><animateMotion dur="2.5s" repeatCount="indefinite" path="M 87 288 L 87 348"/></circle>
+<rect x="40" y="348" width="94" height="18" fill="#f3ead7" stroke="#c44528" stroke-width="1" class="pulse"/>
+<text x="87" y="360" class="m" font-size="8" font-weight="700" fill="#c44528" text-anchor="middle" >114 TESTS PASS</text>
+<text x="87" y="382" class="m" font-size="8" font-weight="700" fill="#385a7a" text-anchor="middle" >FIG. 2C · SAAS</text>
+
+<rect x="520" y="258" width="118" height="134" fill="#e8dbc2" stroke="#16304a" stroke-width="1"/>
+<rect x="547" y="276" width="14" height="14" fill="#c44528" stroke="#16304a" stroke-width="0.9" class="cellW" style="animation-delay:0.00s"/><rect x="563" y="276" width="14" height="14" fill="none" stroke="#7893ab" stroke-width="0.6" stroke-dasharray="2 2"/><rect x="579" y="276" width="14" height="14" fill="none" stroke="#7893ab" stroke-width="0.6" stroke-dasharray="2 2"/><rect x="595" y="276" width="14" height="14" fill="none" stroke="#7893ab" stroke-width="0.6" stroke-dasharray="2 2"/><rect x="547" y="292" width="14" height="14" fill="#385a7a" stroke="#16304a" stroke-width="0.9" class="cellW" style="animation-delay:0.28s"/><rect x="563" y="292" width="14" height="14" fill="#c44528" stroke="#16304a" stroke-width="0.9" class="cellW" style="animation-delay:0.56s"/><rect x="579" y="292" width="14" height="14" fill="none" stroke="#7893ab" stroke-width="0.6" stroke-dasharray="2 2"/><rect x="595" y="292" width="14" height="14" fill="none" stroke="#7893ab" stroke-width="0.6" stroke-dasharray="2 2"/><rect x="547" y="308" width="14" height="14" fill="#385a7a" stroke="#16304a" stroke-width="0.9" class="cellW" style="animation-delay:0.56s"/><rect x="563" y="308" width="14" height="14" fill="#385a7a" stroke="#16304a" stroke-width="0.9" class="cellW" style="animation-delay:0.84s"/><rect x="579" y="308" width="14" height="14" fill="#c44528" stroke="#16304a" stroke-width="0.9" class="cellW" style="animation-delay:1.12s"/><rect x="595" y="308" width="14" height="14" fill="none" stroke="#7893ab" stroke-width="0.6" stroke-dasharray="2 2"/><rect x="547" y="324" width="14" height="14" fill="#385a7a" stroke="#16304a" stroke-width="0.9" class="cellW" style="animation-delay:0.84s"/><rect x="563" y="324" width="14" height="14" fill="#385a7a" stroke="#16304a" stroke-width="0.9" class="cellW" style="animation-delay:1.12s"/><rect x="579" y="324" width="14" height="14" fill="#385a7a" stroke="#16304a" stroke-width="0.9" class="cellW" style="animation-delay:1.40s"/><rect x="595" y="324" width="14" height="14" fill="#c44528" stroke="#16304a" stroke-width="0.9" class="cellW" style="animation-delay:1.68s"/>
+<text x="579" y="358" class="m" font-size="8" font-weight="700" fill="#16304a" text-anchor="middle" >CAUSAL MASK · QKᵀ</text>
+<text x="579" y="382" class="m" font-size="8" font-weight="700" fill="#385a7a" text-anchor="middle" >FIG. 2D · GPT</text>
+
+<text x="164" y="78" class="m" font-size="9.5" font-weight="700" fill="#c44528" text-anchor="start" letter-spacing="1.1">PLATE A  ·  PUBLIC REPO</text><rect x="406" y="66" width="66" height="17" fill="none" stroke="#c44528" stroke-width="1"/><text x="439" y="77.5" class="m" font-size="8.5" font-weight="700" fill="#c44528" text-anchor="middle" >SHIPPED</text><text x="164" y="104" class="f" font-size="19.5" font-weight="700" fill="#16304a" text-anchor="start" >SafeSurf</text><text x="164" y="127" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >Real-time phishing URL classifier pairing a</text><text x="164" y="144" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >TensorFlow DNN with live WHOIS, SSL &amp;</text><text x="164" y="161" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >domain-age signals over FastAPI.</text><line x1="164" y1="175" x2="472" y2="175" stroke="#c8bca4" stroke-width="1"/><text x="164" y="190" class="m" font-size="10" font-weight="600" fill="#385a7a" text-anchor="start" >Python · TensorFlow · FastAPI · WHOIS/SSL</text><text x="656" y="78" class="m" font-size="9.5" font-weight="700" fill="#c44528" text-anchor="start" letter-spacing="1.1">PLATE B  ·  PUBLIC REPO</text><rect x="898" y="66" width="66" height="17" fill="none" stroke="#c44528" stroke-width="1"/><text x="931" y="77.5" class="m" font-size="8.5" font-weight="700" fill="#c44528" text-anchor="middle" >SHIPPED</text><text x="656" y="104" class="f" font-size="19.5" font-weight="700" fill="#16304a" text-anchor="start" >RAG Document Chatbot</text><text x="656" y="127" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >Context-grounded PDF Q&amp;A pipeline using</text><text x="656" y="144" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >semantic chunking, Hugging Face dense</text><text x="656" y="161" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >embeddings &amp; local ChromaDB retrieval.</text><line x1="656" y1="175" x2="964" y2="175" stroke="#c8bca4" stroke-width="1"/><text x="656" y="190" class="m" font-size="10" font-weight="600" fill="#385a7a" text-anchor="start" >Python · LangChain · ChromaDB · Hugging Face</text><text x="164" y="274" class="m" font-size="9.5" font-weight="700" fill="#c44528" text-anchor="start" letter-spacing="1.1">PLATE C  ·  PRIVATE SAAS</text><rect x="406" y="262" width="66" height="17" fill="none" stroke="#c44528" stroke-width="1"/><text x="439" y="273.5" class="m" font-size="8.5" font-weight="700" fill="#c44528" text-anchor="middle" >114 TESTS</text><text x="164" y="300" class="f" font-size="19.5" font-weight="700" fill="#16304a" text-anchor="start" >Quote Copilot (emailerss)</text><text x="164" y="323" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >Multi-provider BYOK quote intake &amp; email</text><text x="164" y="340" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >automation SaaS on FastAPI, PostgreSQL</text><text x="164" y="357" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >with Alembic, embeddings &amp; Next.js UI.</text><line x1="164" y1="371" x2="472" y2="371" stroke="#c8bca4" stroke-width="1"/><text x="164" y="386" class="m" font-size="10" font-weight="600" fill="#385a7a" text-anchor="start" >FastAPI · PostgreSQL · Next.js · TypeScript</text><text x="656" y="274" class="m" font-size="9.5" font-weight="700" fill="#c44528" text-anchor="start" letter-spacing="1.1">PLATE D  ·  DEEP LEARNING</text><rect x="898" y="262" width="66" height="17" fill="none" stroke="#c44528" stroke-width="1"/><text x="931" y="273.5" class="m" font-size="8.5" font-weight="700" fill="#c44528" text-anchor="middle" >PYTORCH</text><text x="656" y="300" class="f" font-size="19.5" font-weight="700" fill="#16304a" text-anchor="start" >LLMs from Scratch</text><text x="656" y="323" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >Ground-up PyTorch implementation of</text><text x="656" y="340" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >tokenization, causal multi-head attention</text><text x="656" y="357" class="s" font-size="12.5" font-weight="400" fill="#16304a" text-anchor="start" >&amp; transformer training loops via uv.</text><line x1="656" y1="371" x2="964" y2="371" stroke="#c8bca4" stroke-width="1"/><text x="656" y="386" class="m" font-size="10" font-weight="600" fill="#385a7a" text-anchor="start" >Python · PyTorch · Transformers · uv</text>
+<line x1="16" y1="418" x2="984" y2="418" stroke="#16304a" stroke-width="1.1"/>
+<rect x="28" y="428" width="944" height="36" fill="#e8dbc2" stroke="#16304a" stroke-width="0.9"/>
+<rect x="28" y="428" width="128" height="36" fill="#16304a"/>
+<text x="92" y="450" class="m" font-size="9" font-weight="800" fill="#f3ead7" text-anchor="middle" letter-spacing="1.2">ALSO BUILT</text>
+<text x="170" y="450" class="f" font-size="11.5" font-weight="700" fill="#16304a" text-anchor="start" >CrimeRate AI</text>
+<text x="264" y="450" class="s" font-size="10.5" font-weight="400" fill="#385a7a" text-anchor="start" >(Python · Pandas · City ML Forecasting)</text>
+<text x="536" y="450" class="m" font-size="12" font-weight="700" fill="#c44528" text-anchor="middle" >·</text>
+<text x="554" y="450" class="f" font-size="11.5" font-weight="700" fill="#16304a" text-anchor="start" >ITMS NMMC Field Survey</text>
+<text x="712" y="450" class="s" font-size="10.5" font-weight="400" fill="#385a7a" text-anchor="start" >(Tata × Honeycomb · 4 Junctions)</text>
+
+</svg>

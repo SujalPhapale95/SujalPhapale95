@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 130" width="1000" height="130" role="img" aria-label="Animated Colophon — click to email sujalphapale95@gmail.com">
+<title>Animated Colophon — click to email sujalphapale95@gmail.com</title>
+<defs>
+<style>.f{font-family:Georgia, 'Times New Roman', serif;}.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;}.beam{animation:bm 3.6s ease-in-out infinite}@keyframes bm{0%,100%{opacity:.92}50%{opacity:.22}}.ring{animation:sp 34s linear infinite;transform-origin:920px 62px}@keyframes sp{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}.pulse{animation:pl 2.4s ease-in-out infinite}@keyframes pl{0%,100%{opacity:1}50%{opacity:.3}}</style>
+
+  <radialGradient id="pg_co" cx="50%" cy="46%" r="68%">
+    <stop offset="0%" stop-color="#f3ead7"/>
+    <stop offset="76%" stop-color="#f3ead7"/>
+    <stop offset="100%" stop-color="#dfd0b2"/>
+  </radialGradient>
+  <pattern id="dgrid_co" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#c8bca4" stroke-width="0.52" opacity="0.55"/>
+  </pattern>
+  <pattern id="dmaj_co" width="120" height="120" patternUnits="userSpaceOnUse">
+    <rect width="120" height="120" fill="url(#dgrid_co)"/>
+    <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#c8bca4" stroke-width="0.85" opacity="0.72"/>
+  </pattern>
+  <pattern id="hatch_co" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#16304a" stroke-width="0.85" opacity="0.42"/>
+  </pattern>
+  <pattern id="redHatch_co" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#c44528" stroke-width="0.85" opacity="0.36"/>
+  </pattern>
+  <pattern id="tealHatch_co" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#2f7a6d" stroke-width="0.85" opacity="0.35"/>
+  </pattern>
+
+</defs>
+
+<rect width="1000" height="130" rx="3" fill="url(#pg_co)"/>
+<rect x="8" y="8" width="984" height="114" fill="none" stroke="#16304a" stroke-width="1.6"/>
+<rect x="14" y="14" width="972" height="102" fill="none" stroke="#16304a" stroke-width="0.75"/>
+<circle cx="11" cy="11" r="1.3" fill="#c44528"/><circle cx="989" cy="11" r="1.3" fill="#c44528"/>
+<circle cx="11" cy="119" r="1.3" fill="#c44528"/><circle cx="989" cy="119" r="1.3" fill="#c44528"/>
+
+<g class="ring">
+  <circle cx="920" cy="62" r="32" fill="none" stroke="#7893ab" stroke-width="0.9" stroke-dasharray="6 4"/>
+</g>
+<g transform="translate(888 22)">
+  <g class="beam">
+    <line x1="0"  y1="21" x2="22" y2="26" stroke="#c44528" stroke-width="1.1"/>
+    <line x1="-2" y1="28" x2="22" y2="28" stroke="#c44528" stroke-width="1.3"/>
+    <line x1="0"  y1="35" x2="22" y2="30" stroke="#c44528" stroke-width="1.1"/>
+    <line x1="42" y1="26" x2="64" y2="21" stroke="#c44528" stroke-width="1.1"/>
+    <line x1="42" y1="28" x2="66" y2="28" stroke="#c44528" stroke-width="1.3"/>
+    <line x1="42" y1="30" x2="64" y2="35" stroke="#c44528" stroke-width="1.1"/>
+  </g>
+  <polygon points="24,36 40,36 45,70 19,70" fill="#e8dbc2" stroke="#16304a" stroke-width="1.4"/>
+  <rect x="26" y="22" width="12" height="14" fill="none" stroke="#16304a" stroke-width="1.3"/>
+  <circle cx="32" cy="29" r="3.8" fill="#c44528" class="pulse"/>
+  <path d="M 24 22 Q 32 13 40 22 Z" fill="#16304a"/>
+  <line x1="12" y1="70" x2="52" y2="70" stroke="#16304a" stroke-width="1.5"/>
+</g>
+
+<text x="34" y="42" class="m" font-size="10" font-weight="700" fill="#c44528" text-anchor="start" letter-spacing="1.5">COLOPHON  //  NAUTICAL BLUEPRINT ZINE · EDITION 02</text>
+<text x="34" y="76" class="f" font-size="26" font-weight="700" fill="#16304a" text-anchor="start" >Let's build something worth navigating to.</text>
+<text x="34" y="102" class="m" font-size="10.5" font-weight="600" fill="#385a7a" text-anchor="start" letter-spacing="0.8">CLICK TO EMAIL SUJALPHAPALE95@GMAIL.COM  ·  OPEN TO ENTRY-LEVEL SWE &amp; AI ROLES</text>
+
+</svg>

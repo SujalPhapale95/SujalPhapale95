@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 352" width="1000" height="352" role="img" aria-label="Animated Drafting Compass showing Sujal Phapale's four cardinal engineering principles">
+<title>Animated Drafting Compass showing Sujal Phapale's four cardinal engineering principles</title>
+<defs>
+<style>.f{font-family:Georgia, 'Times New Roman', serif;}.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;}.dial{animation:sp 54s linear infinite;transform-origin:500px 196px}.innerDial{animation:spr 38s linear infinite;transform-origin:500px 196px}@keyframes sp{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}@keyframes spr{from{transform:rotate(360deg)}to{transform:rotate(0deg)}}.needle{animation:nd 6s ease-in-out infinite;transform-origin:500px 196px}@keyframes nd{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}.flow{animation:fw 2.2s linear infinite}@keyframes fw{from{stroke-dashoffset:18}to{stroke-dashoffset:0}}</style>
+
+  <radialGradient id="pg_pc" cx="50%" cy="46%" r="68%">
+    <stop offset="0%" stop-color="#f3ead7"/>
+    <stop offset="76%" stop-color="#f3ead7"/>
+    <stop offset="100%" stop-color="#dfd0b2"/>
+  </radialGradient>
+  <pattern id="dgrid_pc" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#c8bca4" stroke-width="0.52" opacity="0.55"/>
+  </pattern>
+  <pattern id="dmaj_pc" width="120" height="120" patternUnits="userSpaceOnUse">
+    <rect width="120" height="120" fill="url(#dgrid_pc)"/>
+    <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#c8bca4" stroke-width="0.85" opacity="0.72"/>
+  </pattern>
+  <pattern id="hatch_pc" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#16304a" stroke-width="0.85" opacity="0.42"/>
+  </pattern>
+  <pattern id="redHatch_pc" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#c44528" stroke-width="0.85" opacity="0.36"/>
+  </pattern>
+  <pattern id="tealHatch_pc" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#2f7a6d" stroke-width="0.85" opacity="0.35"/>
+  </pattern>
+
+</defs>
+
+
+<rect width="1000" height="352" rx="3" fill="url(#pg_pc)"/>
+<rect x="16" y="16" width="968" height="320" fill="url(#dmaj_pc)"/>
+<rect x="8" y="8" width="984" height="336" fill="none" stroke="#16304a" stroke-width="1.6"/>
+<rect x="16" y="16" width="968" height="320" fill="none" stroke="#16304a" stroke-width="0.8"/>
+<text x="96.7" y="342.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">A</text><line x1="177.3" y1="8" x2="177.3" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="177.3" y1="336" x2="177.3" y2="344" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="258.0" y="342.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">B</text><line x1="338.7" y1="8" x2="338.7" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="338.7" y1="336" x2="338.7" y2="344" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="419.3" y="342.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">C</text><line x1="500.0" y1="8" x2="500.0" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="500.0" y1="336" x2="500.0" y2="344" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="580.7" y="342.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">D</text><line x1="661.3" y1="8" x2="661.3" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="661.3" y1="336" x2="661.3" y2="344" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="742.0" y="342.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">E</text><line x1="822.7" y1="8" x2="822.7" y2="16" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><line x1="822.7" y1="336" x2="822.7" y2="344" stroke="#16304a" stroke-width="0.8" opacity="0.58"/><text x="903.3" y="342.5" class="m" font-size="6.5" fill="#7893ab" text-anchor="middle">F</text>
+<line x1="8" y1="64" x2="14" y2="64" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="64" x2="992" y2="64" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="100" x2="14" y2="100" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="100" x2="992" y2="100" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="136" x2="14" y2="136" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="136" x2="992" y2="136" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="172" x2="14" y2="172" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="172" x2="992" y2="172" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="208" x2="14" y2="208" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="208" x2="992" y2="208" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="244" x2="14" y2="244" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="244" x2="992" y2="244" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="280" x2="14" y2="280" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="280" x2="992" y2="280" stroke="#7893ab" stroke-width="0.6"/><line x1="8" y1="316" x2="14" y2="316" stroke="#7893ab" stroke-width="0.6"/><line x1="986" y1="316" x2="992" y2="316" stroke="#7893ab" stroke-width="0.6"/>
+<!-- Corner optical crop crosshairs -->
+<circle cx="12" cy="12" r="1.4" fill="#c44528"/><circle cx="988" cy="12" r="1.4" fill="#c44528"/>
+<circle cx="12" cy="340" r="1.4" fill="#c44528"/><circle cx="988" cy="340" r="1.4" fill="#c44528"/>
+<!-- Top Folio Header Band -->
+<line x1="16" y1="42" x2="984" y2="42" stroke="#16304a" stroke-width="1"/>
+<rect x="16" y="16" width="112" height="26" fill="#16304a"/>
+<text x="72" y="33" class="m" font-size="10.5" font-weight="700" fill="#f3ead7" text-anchor="middle" letter-spacing="1.4">SHEET 09</text>
+<text x="142" y="33" class="m" font-size="11.5" font-weight="700" fill="#16304a" text-anchor="start" letter-spacing="1.35">THE DRAFTING COMPASS  //  HOW I ENGINEER &amp; DIRECT</text>
+<text x="972" y="33" class="m" font-size="9.8" font-weight="600" fill="#385a7a" text-anchor="end" letter-spacing="1">4 CARDINAL RULES</text>
+
+<circle cx="500" cy="196" r="106" fill="#e8dbc2" stroke="#16304a" stroke-width="1.4"/>
+<g class="dial"><line x1="591.0" y1="196.0" x2="603.0" y2="196.0" stroke="#c44528" stroke-width="1.6"/><line x1="594.5" y1="212.7" x2="601.4" y2="213.9" stroke="#16304a" stroke-width="0.8"/><line x1="590.2" y1="228.8" x2="596.8" y2="231.2" stroke="#16304a" stroke-width="0.8"/><line x1="578.8" y1="241.5" x2="589.2" y2="247.5" stroke="#16304a" stroke-width="1.6"/><line x1="573.5" y1="257.7" x2="578.9" y2="262.2" stroke="#16304a" stroke-width="0.8"/><line x1="561.7" y1="269.5" x2="566.2" y2="274.9" stroke="#16304a" stroke-width="0.8"/><line x1="545.5" y1="274.8" x2="551.5" y2="285.2" stroke="#16304a" stroke-width="1.6"/><line x1="532.8" y1="286.2" x2="535.2" y2="292.8" stroke="#16304a" stroke-width="0.8"/><line x1="516.7" y1="290.5" x2="517.9" y2="297.4" stroke="#16304a" stroke-width="0.8"/><line x1="500.0" y1="287.0" x2="500.0" y2="299.0" stroke="#c44528" stroke-width="1.6"/><line x1="483.3" y1="290.5" x2="482.1" y2="297.4" stroke="#16304a" stroke-width="0.8"/><line x1="467.2" y1="286.2" x2="464.8" y2="292.8" stroke="#16304a" stroke-width="0.8"/><line x1="454.5" y1="274.8" x2="448.5" y2="285.2" stroke="#16304a" stroke-width="1.6"/><line x1="438.3" y1="269.5" x2="433.8" y2="274.9" stroke="#16304a" stroke-width="0.8"/><line x1="426.5" y1="257.7" x2="421.1" y2="262.2" stroke="#16304a" stroke-width="0.8"/><line x1="421.2" y1="241.5" x2="410.8" y2="247.5" stroke="#16304a" stroke-width="1.6"/><line x1="409.8" y1="228.8" x2="403.2" y2="231.2" stroke="#16304a" stroke-width="0.8"/><line x1="405.5" y1="212.7" x2="398.6" y2="213.9" stroke="#16304a" stroke-width="0.8"/><line x1="409.0" y1="196.0" x2="397.0" y2="196.0" stroke="#c44528" stroke-width="1.6"/><line x1="405.5" y1="179.3" x2="398.6" y2="178.1" stroke="#16304a" stroke-width="0.8"/><line x1="409.8" y1="163.2" x2="403.2" y2="160.8" stroke="#16304a" stroke-width="0.8"/><line x1="421.2" y1="150.5" x2="410.8" y2="144.5" stroke="#16304a" stroke-width="1.6"/><line x1="426.5" y1="134.3" x2="421.1" y2="129.8" stroke="#16304a" stroke-width="0.8"/><line x1="438.3" y1="122.5" x2="433.8" y2="117.1" stroke="#16304a" stroke-width="0.8"/><line x1="454.5" y1="117.2" x2="448.5" y2="106.8" stroke="#16304a" stroke-width="1.6"/><line x1="467.2" y1="105.8" x2="464.8" y2="99.2" stroke="#16304a" stroke-width="0.8"/><line x1="483.3" y1="101.5" x2="482.1" y2="94.6" stroke="#16304a" stroke-width="0.8"/><line x1="500.0" y1="105.0" x2="500.0" y2="93.0" stroke="#c44528" stroke-width="1.6"/><line x1="516.7" y1="101.5" x2="517.9" y2="94.6" stroke="#16304a" stroke-width="0.8"/><line x1="532.8" y1="105.8" x2="535.2" y2="99.2" stroke="#16304a" stroke-width="0.8"/><line x1="545.5" y1="117.2" x2="551.5" y2="106.8" stroke="#16304a" stroke-width="1.6"/><line x1="561.7" y1="122.5" x2="566.2" y2="117.1" stroke="#16304a" stroke-width="0.8"/><line x1="573.5" y1="134.3" x2="578.9" y2="129.8" stroke="#16304a" stroke-width="0.8"/><line x1="578.8" y1="150.5" x2="589.2" y2="144.5" stroke="#16304a" stroke-width="1.6"/><line x1="590.2" y1="163.2" x2="596.8" y2="160.8" stroke="#16304a" stroke-width="0.8"/><line x1="594.5" y1="179.3" x2="601.4" y2="178.1" stroke="#16304a" stroke-width="0.8"/></g>
+<g class="innerDial">
+  <circle cx="500" cy="196" r="74" fill="none" stroke="#385a7a" stroke-width="0.9" stroke-dasharray="6 4"/>
+</g>
+<polygon points="452,148 500,183 548,244 500,209" fill="url(#hatch_pc)" stroke="#385a7a" stroke-width="0.8"/>
+<polygon points="548,148 513,196 452,244 487,196" fill="url(#hatch_pc)" stroke="#385a7a" stroke-width="0.8"/>
+<polygon points="500,114 512,196 500,278 488,196" fill="#f3ead7" stroke="#16304a" stroke-width="1.4"/>
+<polygon points="418,196 500,184 582,196 500,208" fill="#f3ead7" stroke="#16304a" stroke-width="1.4"/>
+<g class="needle">
+  <polygon points="500,120 506.5,196 493.5,196" fill="#c44528"/>
+  <polygon points="500,272 506.5,196 493.5,196" fill="#16304a"/>
+</g>
+<circle cx="500" cy="196" r="6.5" fill="#f3ead7" stroke="#16304a" stroke-width="2"/>
+<text x="500" y="83" class="m" font-size="9.5" font-weight="700" fill="#c44528" text-anchor="middle" >N · 000°</text>
+<text x="500" y="321" class="m" font-size="9.5" font-weight="700" fill="#16304a" text-anchor="middle" >S · 180°</text>
+<text x="374" y="200" class="m" font-size="9" font-weight="700" fill="#16304a" text-anchor="middle" >270° W</text>
+<text x="626" y="200" class="m" font-size="9" font-weight="700" fill="#16304a" text-anchor="middle" >E 090°</text>
+
+<path d="M 332 120 L 392 120 L 424 144" fill="none" stroke="#c44528" stroke-width="1.2" stroke-dasharray="5 4" class="flow"/>
+<line x1="36" y1="86" x2="36" y2="158" stroke="#c44528" stroke-width="2.5"/>
+<text x="50" y="104" class="m" font-size="10" font-weight="800" fill="#c44528" text-anchor="start" letter-spacing="1">N  ·  BUILD THE LAYER BELOW</text>
+<text x="50" y="125" class="f" font-size="13" font-weight="700" fill="#16304a" text-anchor="start" >Write transformers &amp; training loops</text>
+<text x="50" y="143" class="s" font-size="11.5" font-weight="400" fill="#385a7a" text-anchor="start" >from scratch in PyTorch before wrapping APIs.</text>
+
+<path d="M 332 266 L 392 266 L 424 244" fill="none" stroke="#16304a" stroke-width="1.2" stroke-dasharray="5 4" class="flow"/>
+<line x1="36" y1="228" x2="36" y2="300" stroke="#16304a" stroke-width="2.5"/>
+<text x="50" y="246" class="m" font-size="10" font-weight="800" fill="#16304a" text-anchor="start" letter-spacing="1">W  ·  CODE MEETS 3D CRAFT</text>
+<text x="50" y="267" class="f" font-size="13" font-weight="700" fill="#16304a" text-anchor="start" >Clean architecture makes systems work;</text>
+<text x="50" y="285" class="s" font-size="11.5" font-weight="400" fill="#385a7a" text-anchor="start" >Blender craft &amp; UI make them memorable.</text>
+
+<path d="M 668 120 L 608 120 L 576 144" fill="none" stroke="#16304a" stroke-width="1.2" stroke-dasharray="5 4" class="flow"/>
+<line x1="964" y1="86" x2="964" y2="158" stroke="#16304a" stroke-width="2.5"/>
+<text x="950" y="104" class="m" font-size="10" font-weight="800" fill="#16304a" text-anchor="end" letter-spacing="1">E  ·  AUDIT BEFORE RUNNING</text>
+<text x="950" y="125" class="f" font-size="13" font-weight="700" fill="#16304a" text-anchor="end" >Inspect third-party repos &amp; scripts</text>
+<text x="950" y="143" class="s" font-size="11.5" font-weight="400" fill="#385a7a" text-anchor="end" >for hidden risks prior to execution.</text>
+
+<path d="M 668 266 L 608 266 L 576 244" fill="none" stroke="#c44528" stroke-width="1.2" stroke-dasharray="5 4" class="flow"/>
+<line x1="964" y1="228" x2="964" y2="300" stroke="#c44528" stroke-width="2.5"/>
+<text x="950" y="246" class="m" font-size="10" font-weight="800" fill="#c44528" text-anchor="end" letter-spacing="1">S  ·  ZERO VENDOR LOCK-IN</text>
+<text x="950" y="267" class="f" font-size="13" font-weight="700" fill="#16304a" text-anchor="end" >Design BYOK multi-provider LLM routers</text>
+<text x="950" y="285" class="s" font-size="11.5" font-weight="400" fill="#385a7a" text-anchor="end" >so models swap cleanly without rewrites.</text>
+
+</svg>

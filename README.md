@@ -1,227 +1,157 @@
-<!-- Studio profile README. Static SVGs live in assets/; live scoreboard & snake are redrawn daily by .github/workflows/profile.yml -->
+<!-- Collector's Edition Animated Nautical Blueprint Zine (v2) for Sujal Phapale. Art lives in assets/; daily logbook & snake are stamped by .github/workflows/blueprint.yml -->
 
 <p align="center">
-  <img src="assets/hero.svg" alt="Sujal Phapale — AI Engineer and 3D Artist" width="100%"/>
+  <img src="assets/hero.svg" alt="Animated architectural cross-section blueprint of a coastal lighthouse with volumetric Fresnel beams, drifting light motes, and rotating drafting dials" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="assets/intro.svg" alt="Director's Note: B.Tech Computer Engineering graduate building AI/ML systems and Blender 3D worlds." width="100%"/>
+  <img src="assets/title-block.svg" alt="Sujal Phapale — AI/ML Engineer, FastAPI Developer, and Blender 3D Artist" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sujal-phapale-545b6a318/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="32%"/></a>
-  <a href="https://www.instagram.com/sujal.phapale/"><img src="assets/btn-instagram.svg" alt="Instagram 3D Art and Shorts" width="32%"/></a>
-  <a href="https://github.com/SujalPhapale95?tab=repositories"><img src="assets/btn-repos.svg" alt="All public repositories" width="32%"/></a>
+  <a href="mailto:sujalphapale95@gmail.com"><img src="assets/btn-email.svg" alt="Email Sujal Phapale" width="24%"/></a>
+  <a href="https://www.linkedin.com/in/sujal-phapale-545b6a318/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="24%"/></a>
+  <a href="https://www.instagram.com/sujal.phapale/"><img src="assets/btn-instagram.svg" alt="Instagram 3D Work" width="24%"/></a>
+  <a href="https://github.com/SujalPhapale95?tab=repositories"><img src="assets/btn-repos.svg" alt="All Public Repositories" width="24%"/></a>
 </p>
 
 <p align="center">
-  <b>SCENE OUTLINER</b>&nbsp;&nbsp;
-  <a href="#user-content-timeline">Timeline</a> ·
-  <a href="#user-content-nodes">Skill Graph</a> ·
-  <a href="#user-content-builds">Main Builds</a> ·
-  <a href="#user-content-creative">3D &amp; Lab</a> ·
-  <a href="#user-content-shelf">Asset Shelf</a> ·
-  <a href="#user-content-badges">Credentials</a> ·
-  <a href="#user-content-pipeline">Workflow</a> ·
-  <a href="#user-content-stats">Render Log</a>
+  <b>FOLIO INDEX</b> &nbsp;·&nbsp;
+  <a href="#user-content-section">01 Section</a> ·
+  <a href="#user-content-plates">02 Projects</a> ·
+  <a href="#user-content-circuit">03 Architecture</a> ·
+  <a href="#user-content-atelier">04 3D Atelier</a> ·
+  <a href="#user-content-itms">05 ITMS Survey</a> ·
+  <a href="#user-content-chart">06 Career Chart</a> ·
+  <a href="#user-content-instruments">07 Instruments</a> ·
+  <a href="#user-content-stamps">08 Stamps</a> ·
+  <a href="#user-content-compass">09 Compass</a> ·
+  <a href="#user-content-logbook">10 Logbook</a>
 </p>
 
-<a name="timeline"></a>
-<img src="assets/banner-timeline.svg" alt="01: Career Timeline" width="100%"/>
+<p align="center"><img src="assets/divider.svg" alt="Nautical compass divider" width="100%"/></p>
 
+<a name="section"></a>
 <p align="center">
-  <img src="assets/timeline.svg" alt="Keyframe timeline from RAIT to open SWE and AI roles" width="100%"/>
+  <img src="assets/cross-section.svg" alt="Sheet 01: Animated 4-floor architectural cross-section of a lighthouse mapping Sujal Phapale's AI, Backend, 3D, and Cloud craft" width="100%"/>
 </p>
 
-| Keyframe | Scene | What happened there |
-|:---:|---|---|
-| **2022–26** | **RAIT, Navi Mumbai** | B.Tech in Computer Engineering. Focused on Python, SQL, neural networks, RAG pipelines, and networking fundamentals. |
-| **2024–25** | **THE Wall** | Jr. Designer Head. Led student designers producing event visuals and mentored juniors on design tooling. |
-| **Jan–May '26** | **Tata × Honeycomb (i-ON)** | ITMS field internship for NMMC. Observed, studied, and surveyed 4 Navi Mumbai junctions—documenting adaptive traffic signals, ANPR, red-light violation detection, eChallan workflows, and GIS layouts. |
-| **Active** | **Solo Blender 3D Freelance** | Modeling 3D architectural exteriors, stylized character rigs, and 9:16 vertical horror animated shorts. |
-| **Now** | **Next Role** | ▶ Open to entry-level **Software Developer / AI Engineer** opportunities. |
-
-<a name="nodes"></a>
-<img src="assets/banner-nodes.svg" alt="02: Skill Graph" width="100%"/>
-
+<a name="plates"></a>
 <p align="center">
-  <img src="assets/nodes.svg" alt="Shader node graph connecting AI/ML, Backend, and 3D Motion skills" width="100%"/>
+  <img src="assets/blueprints-work.svg" alt="Sheet 02: Animated engineering specification plates for SafeSurf, RAG Document Chatbot, Quote Copilot (emailerss), and LLMs from Scratch" width="100%"/>
 </p>
 
-I work across two tracks that reinforce each other: **practical AI engineering** (FastAPI backends, vector retrieval, local CUDA PyTorch training) and **3D visual storytelling** (Blender environments, character rigs, and programmatic video pipelines).
+* **[SafeSurf](https://github.com/shreyassindhur/SafeSurf)** *(Plate A · Public)* — Real-time phishing URL detector pairing a TensorFlow Deep Neural Network with live WHOIS, SSL certificate metadata, and domain-age inspection via FastAPI.
+* **[RAG Document Chatbot](https://github.com/SujalPhapale95/RAG-Document-Chatbot)** *(Plate B · Public)* — Context-grounded PDF Q&A assistant using semantic chunking, Hugging Face embeddings, ChromaDB vector search, and LangChain retrieval.
+* **Quote Copilot (`emailerss`)** *(Plate C · Private SaaS)* — Multi-provider B2B quote intake and AI email workflow platform designed with a BYOK router so teams aren't locked into a single LLM vendor; built on FastAPI, PostgreSQL with Alembic, embeddings, Next.js/TypeScript, and 114 passing tests. *(Happy to walk through the architecture on a call.)*
+* **LLMs from Scratch** *(Plate D · Deep Learning)* — Ground-up PyTorch implementation of tokenization, causal multi-head self-attention, and transformer training loops managed via `uv`.
+* **CrimeRate AI** *(ML Analytics)* — Predictive analytics web app forecasting and comparing crime rate trends across major Indian cities using Python and Pandas.
 
-<a name="builds"></a>
-<img src="assets/banner-builds.svg" alt="03: Flagship Builds" width="100%"/>
-
+<a name="circuit"></a>
 <p align="center">
-  <a href="https://github.com/shreyassindhur/SafeSurf">
-    <img src="assets/build-safesurf.svg" alt="SafeSurf AI Phishing URL Detector" width="100%"/>
-  </a>
+  <img src="assets/system-blueprint.svg" alt="Sheet 03: End-to-End AI and Backend Production Circuit Blueprint with animated data packets" width="100%"/>
 </p>
-
-**The goal:** catch phishing URLs in real time by pairing a Deep Neural Network with live domain intelligence instead of static blocklists.
-
-- **Model:** TensorFlow Deep Neural Network trained on lexical and structural URL patterns
-- **Live signals:** FastAPI backend fetches real-time domain age, SSL certificate metadata, and WHOIS records per request
-- **Delivery:** Low-latency REST API returning both classification and extracted security signals
 
 <details>
-<summary><b>🗺️ Architecture map</b></summary>
+<summary><b>📐 Expand Detailed Mermaid System Schematics (SafeSurf · RAG Chatbot · Quote Copilot)</b></summary>
 
+**Plate A — SafeSurf**
 ```mermaid
 flowchart LR
-    U[User / Client] --> API[FastAPI Backend]
+    U[Client] --> API[FastAPI Backend]
     API --> LEX[URL Feature Extractor]
     API --> LIVE[Live WHOIS + SSL + Domain Age]
     LEX --> DNN[TensorFlow DNN]
-    LIVE --> AGG[Risk Aggregator]
-    DNN --> AGG
-    AGG --> OUT[Phishing Verdict + Signals]
+    LIVE --> SCORE[Risk Scoring]
+    DNN --> SCORE
+    SCORE --> RES[Verdict + Signals]
 ```
 
-</details>
-
-**Stack:** `Python` `TensorFlow` `FastAPI` `REST APIs` `WHOIS` `SSL`
-
-<p align="center">
-  <a href="https://github.com/SujalPhapale95/RAG-Document-Chatbot">
-    <img src="assets/build-rag.svg" alt="RAG Document Chatbot" width="100%"/>
-  </a>
-</p>
-
-**The goal:** let users interrogate dense PDFs in natural language with answers grounded strictly in retrieved passages.
-
-- **Ingestion:** Chunks PDFs cleanly and encodes dense embeddings via Hugging Face models
-- **Vector search:** Local ChromaDB persistence for fast similarity retrieval
-- **Synthesis:** LangChain retrieval chain constraining responses to top-k matched context
-
-<details>
-<summary><b>🗺️ Architecture map</b></summary>
-
+**Plate B — RAG Document Chatbot**
 ```mermaid
 flowchart LR
-    PDF[PDF Document] --> CHUNK[Text Splitter]
-    CHUNK --> EMB[Hugging Face Embeddings]
-    EMB --> VDB[(ChromaDB)]
-    Q[User Query] --> RET[Top-K Vector Retrieval]
-    VDB --> RET
-    RET --> LC[LangChain Context Chain]
+    PDF[PDF Upload] --> SPLIT[Semantic Splitter]
+    SPLIT --> EMB[Hugging Face Embeddings]
+    EMB --> DB[(ChromaDB)]
+    Q[Query] --> RET[Top-K Retrieval]
+    DB --> RET
+    RET --> LC[LangChain Prompt]
     LC --> ANS[Grounded Answer]
 ```
 
-</details>
-
-**Stack:** `Python` `LangChain` `ChromaDB` `Hugging Face` `Vector Embeddings`
-
-<p align="center">
-  <a href="https://github.com/SujalPhapale95?tab=repositories">
-    <img src="assets/build-llm.svg" alt="LLMs from Scratch" width="100%"/>
-  </a>
-</p>
-
-**The goal:** understand transformer internals below the API layer by building and training GPT-style blocks locally on CUDA.
-
-- **Core architecture:** Tokenization, causal multi-head self-attention, layer norm, and training loops written in PyTorch
-- **Local GPU setup:** Isolated `uv` environment running CUDA-accelerated PyTorch on an RTX 3060 Ti
-
-**Stack:** `Python` `PyTorch` `CUDA` `uv` `Transformers`
-
-<p align="center">
-  <img src="assets/build-emailerss.svg" alt="emailerss AI Email Workflow SaaS" width="100%"/>
-</p>
-
-> 🔒 Active B2B SaaS build (private repository) — happy to walk through the architecture on a call.
-
-**The goal:** design an AI-assisted B2B email workflow app without locking users into a single model provider.
-
-- **Provider-agnostic:** Bring-your-own-key architecture across multiple LLM providers
-- **Full-stack & tested:** Python API + Next.js web workspace backed by pytest, Ruff linting, TypeScript checks, and CI workflows
-
-<details>
-<summary><b>🗺️ Architecture map</b></summary>
-
+**Plate C — Quote Copilot (emailerss)**
 ```mermaid
 flowchart LR
-    WEB[Next.js Web UI] --> API[Python / FastAPI API]
-    API --> ROUTER{Multi-Provider LLM Router}
+    WEB[Next.js / TypeScript UI] --> API[FastAPI Backend]
+    API --> ROUTER{Multi-Provider BYOK Router}
     ROUTER --> P1[Provider A]
     ROUTER --> P2[Provider B]
-    API --> DB[(Database + Backup Scripts)]
+    API --> DB[(PostgreSQL + Alembic)]
 ```
 
 </details>
 
-**Stack:** `Python` `FastAPI` `Next.js` `TypeScript` `Multi-Provider LLM` `pytest` `Ruff` `GitHub Actions`
+<p align="center"><img src="assets/divider.svg" alt="Nautical compass divider" width="100%"/></p>
 
-<a name="creative"></a>
-<img src="assets/banner-creative.svg" alt="04: 3D and Creative Lab" width="100%"/>
-
-| Piece | Format | What it is | Tools |
-|---|---|---|---|
-| **WASH BAY 02** | 9:16 Horror Series | Three-part nocturnal petrol-station thriller blending 3D scenes with a programmatic video &amp; audio render pipeline. | Blender · Three.js · Remotion |
-| **Architectural 3D Modeling** | Freelance 3D | Exterior campus &amp; environmental modeling built from orthographic references and clean topology. | Blender 3D |
-| **Stylized Rigs &amp; Shorts** | Character 3D | Custom stickman and Roblox-proportioned character rigs built for fast vertical animation. | Blender · Rigging |
-| **Interactive ASCII Motion** | Web Experiment | Zero-dependency 9:16 HTML/CSS/JS animated ASCII art cards and motion graphics. | HTML · CSS · JavaScript |
-
-<a name="shelf"></a>
-<img src="assets/banner-shelf.svg" alt="05: Asset Shelf" width="100%"/>
-
+<a name="atelier"></a>
 <p align="center">
-  <img src="assets/shelf.svg" alt="Asset shelf of active tools" width="100%"/>
+  <img src="assets/blender-atelier.svg" alt="Sheet 04: Blender 3D Atelier showing orthographic campus modeling, wireframe-to-shaded wipe, and animated armature rigging" width="100%"/>
 </p>
 
-<details>
-<summary><b>📂 Shelf breakdown</b></summary>
-
-| Category | Tools | Where I use them |
-|---|---|---|
-| **AI &amp; ML** | Python, PyTorch, TensorFlow, LangChain, ChromaDB, Hugging Face | SafeSurf DNN, RAG Chatbot, local CUDA LLM training |
-| **Backend &amp; Data** | FastAPI, SQL, REST APIs, JavaScript, NumPy, Pandas, uv | API services, data pipelines, `emailerss` workspace |
-| **3D &amp; Creative** | Blender 3D, Three.js, Remotion, Rigging, ASCII Motion, Figma | Freelance 3D exteriors, WASH BAY 02 shorts, THE Wall design |
-| **Cloud, Net &amp; Ops** | GitHub Actions, Docker, AWS Cloud Architecting, Cisco Networking, pytest, Ruff | CI pipelines, container checks, networking fundamentals |
-
-</details>
-
-<a name="badges"></a>
-<img src="assets/banner-badges.svg" alt="06: Credentials and Milestones" width="100%"/>
-
+<a name="itms"></a>
 <p align="center">
-  <img src="assets/badges.svg" alt="Eight verified credentials and milestones" width="100%"/>
+  <img src="assets/field-study-itms.svg" alt="Sheet 05: NMMC ITMS 4-Junction Urban Traffic Field Survey Blueprint with animated signals and ANPR cones" width="100%"/>
 </p>
 
-- **AWS Academy Graduate** — Cloud Architecting
-- **Alteryx** — Machine Learning Fundamentals
-- **Cisco Networking** — [Introduction to Cybersecurity (Credly Badge)](https://www.credly.com/badges/98c31879-c10f-4f83-8d03-1472e025cf86/public_url)
-
-<a name="pipeline"></a>
-<img src="assets/banner-pipeline.svg" alt="07: How I Work" width="100%"/>
-
+<a name="chart"></a>
 <p align="center">
-  <img src="assets/pipeline.svg" alt="Studio workflow pipeline: Audit, Core, Open, Craft" width="100%"/>
+  <img src="assets/voyage-chart.svg" alt="Sheet 06: Animated hydrographic survey chart mapping Sujal Phapale's career from RAIT to open SWE and AI roles" width="100%"/>
 </p>
 
-- **Audit before running.** I inspect third-party repos, scripts, and dependencies before executing them locally.
-- **Build the layer below.** Implementing attention and training loops from scratch in PyTorch makes debugging real AI apps far easier.
-- **No single-vendor lock-in.** AI APIs change fast—I structure LLM backends so providers can be swapped cleanly.
-- **Code meets visual craft.** Clean architecture gets the app working; thoughtful UI and motion make people remember it.
+| Waypoint | Period | Record |
+|---|:---:|---|
+| **01 · RAIT, Navi Mumbai** | 2022–26 | B.Tech in Computer Engineering (D. Y. Patil Deemed to be University). Core focus on Python, SQL, deep learning, RAG pipelines, and networking. |
+| **02 · Blender Workshop Instructor** | Mar 2024 | Conducted a two-day hands-on 3D modeling & animation workshop for 50–80 students at DYPU RAIT. |
+| **03 · THE Wall** | 2024–25 | Jr. Designer Head. Directed student designers producing event visuals and mentored juniors on design tooling. |
+| **04 · Honeycomb Telnet (i-ON) · Tata × NMMC** | Jan–May '26 | ITMS field internship. Observed, studied, and surveyed four Navi Mumbai junctions—documenting adaptive signals, ANPR, red-light violation detection, eChallan workflows, GIS layouts, and feasibility. |
+| **05 · Open Harbor** | Active | Solo Blender 3D freelance · Open to entry-level **Software Developer & AI Engineer** roles. |
 
-<a name="stats"></a>
-<img src="assets/banner-stats.svg" alt="08: Render Log and Activity" width="100%"/>
+<p align="center"><img src="assets/divider.svg" alt="Nautical compass divider" width="100%"/></p>
 
+<a name="instruments"></a>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SujalPhapale95/SujalPhapale95/output/scoreboard.svg" alt="Live GitHub telemetry scoreboard" width="100%"/>
+  <img src="assets/instruments.svg" alt="Sheet 07: Prussian blue instrument index of 20 tools and 3 verified credentials" width="100%"/>
+</p>
+
+* **AWS Academy Graduate** — Cloud Architecting
+* **Alteryx** — Machine Learning Fundamentals
+* **Cisco Networking** — [Introduction to Cybersecurity (Verified Credly Badge)](https://www.credly.com/badges/98c31879-c10f-4f83-8d03-1472e025cf86/public_url)
+
+<a name="stamps"></a>
+<p align="center">
+  <img src="assets/achievements-stamps.svg" alt="Sheet 08: Collector's Harbor Stamps featuring 8 perforated archival milestone seals" width="100%"/>
+</p>
+
+<a name="compass"></a>
+<p align="center">
+  <img src="assets/principles-compass.svg" alt="Sheet 09: Animated Drafting Compass illustrating Sujal Phapale's four cardinal engineering principles" width="100%"/>
+</p>
+
+<a name="logbook"></a>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SujalPhapale95/SujalPhapale95/output/logbook.svg" alt="Sheet 10: Daily ink-stamped Harbor Logbook live GitHub metrics" width="100%"/>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SujalPhapale95/SujalPhapale95/output/snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SujalPhapale95/SujalPhapale95/output/snake.svg"/>
-    <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/SujalPhapale95/SujalPhapale95/output/snake.svg" width="100%"/>
+    <img alt="Prussian blue and terracotta contribution snake" src="https://raw.githubusercontent.com/SujalPhapale95/SujalPhapale95/output/snake.svg" width="100%"/>
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sujal-phapale-545b6a318/"><img src="assets/footer-cta.svg" alt="Render Complete — Let's Build" width="100%"/></a>
+  <a href="mailto:sujalphapale95@gmail.com"><img src="assets/colophon.svg" alt="Animated Colophon — click to email sujalphapale95@gmail.com" width="100%"/></a>
 </p>
 
-<p align="center"><sub>Open to entry-level Software Developer &amp; AI Engineer roles · All SVGs generated via Python and synced daily with GitHub Actions</sub></p>
+<p align="center"><sub>Nautical Blueprint Zine · Edition 02 · Animated Prussian blue &amp; terracotta drafting sheets synced daily with GitHub Actions</sub></p>
